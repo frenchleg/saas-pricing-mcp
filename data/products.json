@@ -87,7 +87,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.notion.com/security",
         "subprocessors_url": "https://trust.notion.com/subprocessors",
         "dpa_url": null,
@@ -183,7 +183,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://slack.com/intl/en-gb/trust/compliance",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -274,7 +274,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://asana.com/trust",
         "subprocessors_url": null,
         "dpa_url": "https://asana.com/terms/data-processing",
@@ -369,7 +369,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.atlassian.com/trust/data-protection",
         "subprocessors_url": "https://www.atlassian.com/legal/sub-processors",
         "dpa_url": null,
@@ -484,7 +484,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://monday.com/trustcenter",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -599,7 +599,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://clickup.com/security",
         "subprocessors_url": "https://clickup.com/terms/dpa/subprocessors",
         "dpa_url": "https://clickup.com/terms/dpa",
@@ -695,7 +695,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://linear.app/security",
         "subprocessors_url": null,
         "dpa_url": "https://linear.app/dpa",
@@ -774,7 +774,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.airtable.com/company/trust-and-security",
         "subprocessors_url": "https://www.airtable.com/company/subprocessors",
         "dpa_url": null,
@@ -871,7 +871,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://trust.miro.com/",
         "subprocessors_url": "https://trust.miro.com/subprocessors",
         "dpa_url": null,
@@ -968,7 +968,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.zoom.com/en/trust/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -1061,7 +1061,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.atlassian.com/trust/data-protection",
         "subprocessors_url": "https://www.atlassian.com/legal/sub-processors",
         "dpa_url": null,
@@ -1146,7 +1146,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.atlassian.com/trust/data-protection",
         "subprocessors_url": "https://www.atlassian.com/legal/sub-processors",
         "dpa_url": null,
@@ -1234,7 +1234,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://calendly.com/security",
         "subprocessors_url": "https://calendly.com/help/calendly-sub-processors-gdpr-ccpa",
         "dpa_url": "https://calendly.com/legal/data-processing-addendum",
@@ -1322,7 +1322,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.atlassian.com/legal/security-measures",
         "subprocessors_url": null,
         "dpa_url": "https://www.atlassian.com/legal/data-processing-addendum",
@@ -1401,7 +1401,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://github.com/trust-center",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -1479,7 +1479,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://about.gitlab.com/security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -1561,7 +1561,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://vercel.com/security",
         "subprocessors_url": null,
         "dpa_url": "https://vercel.com/legal/dpa",
@@ -1655,7 +1655,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.netlify.com/security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -1753,7 +1753,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://supabase.com/security",
         "subprocessors_url": "https://supabase.com/legal/customer-resources/subprocessor-list",
         "dpa_url": "https://supabase.com/legal/customer-resources/data-processing-addendum",
@@ -1848,7 +1848,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://render.com/security",
         "subprocessors_url": null,
         "dpa_url": "https://render.com/dpa",
@@ -1938,7 +1938,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": "https://railway.com/legal/dpa",
@@ -2028,7 +2028,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://sentry.io/security/?",
         "subprocessors_url": "https://sentry.io/legal/subprocessors/",
         "dpa_url": "https://sentry.io/legal/dpa/",
@@ -2118,7 +2118,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.postman.com/security/",
         "subprocessors_url": "https://www.postman.com/legal/sub-processors/",
         "dpa_url": null,
@@ -2201,7 +2201,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://neon.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -2291,7 +2291,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.figma.com/security/",
         "subprocessors_url": "https://www.figma.com/sub-processors/",
         "dpa_url": "https://www.figma.com/legal/dpa/",
@@ -2378,7 +2378,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -2465,7 +2465,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.framer.com/legal/security",
         "subprocessors_url": null,
         "dpa_url": "https://www.framer.com/legal/data-processing-addendum",
@@ -2542,7 +2542,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -2636,7 +2636,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://legal.hubspot.com/security",
         "subprocessors_url": null,
         "dpa_url": "https://legal.hubspot.com/dpa",
@@ -2730,7 +2730,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://mailchimp.com/about/security/",
         "subprocessors_url": "https://mailchimp.com/legal/subprocessors/",
         "dpa_url": "https://mailchimp.com/legal/data-processing-addendum/",
@@ -2808,7 +2808,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -2817,13 +2817,15 @@
         "iso42001": null,
         "cyber_essentials": null,
         "pci_dss": null,
-        "gdpr": null,
+        "gdpr": "yes",
         "hipaa": null,
         "eu_data_residency": null,
         "uk_data_residency": null,
         "ai_training": null,
-        "notes": "Vendor's security pages could not be read automatically; check its trust centre.",
-        "evidence": {}
+        "notes": null,
+        "evidence": {
+          "gdpr": "https://kit.com/privacy"
+        }
       }
     },
     {
@@ -2882,7 +2884,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -2966,7 +2968,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.intercom.com/security",
         "subprocessors_url": "https://www.intercom.com/legal/subprocessors-list",
         "dpa_url": "https://www.intercom.com/legal/data-processing-agreement",
@@ -3057,7 +3059,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.zendesk.com/trust-center/",
         "subprocessors_url": null,
         "dpa_url": "https://www.zendesk.com/company/data-processing-agreement/",
@@ -3143,7 +3145,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": "https://www.pipedrive.com/en/subprocessors",
         "dpa_url": null,
@@ -3235,7 +3237,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.shopify.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -3323,7 +3325,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://trust.squarespace.com/",
         "subprocessors_url": null,
         "dpa_url": "https://www.squarespace.com/dpa",
@@ -3411,7 +3413,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.wix.com/website-security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -3503,7 +3505,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.xero.com/uk/security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -3603,7 +3605,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://cloud.google.com/security/compliance/soc-2",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -3696,7 +3698,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.microsoft.com/en-gb/trust-center",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -3801,7 +3803,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.dropbox.com/features/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -3891,7 +3893,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://1password.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -3980,7 +3982,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://docs.zapier.com/mcp/manage/security",
         "subprocessors_url": "https://zapier.com/legal/subprocessors",
         "dpa_url": null,
@@ -4077,7 +4079,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.make.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -4196,7 +4198,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://openai.com/security-and-privacy/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -4320,7 +4322,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -4447,16 +4449,16 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://cursor.com/security",
-        "subprocessors_url": "https://cursor.com/legal/subprocessors",
+        "subprocessors_url": "https://trust.cursor.com/subprocessors",
         "dpa_url": null,
         "soc2": "type2",
         "iso27001": "yes",
         "iso42001": "yes",
         "cyber_essentials": null,
         "pci_dss": null,
-        "gdpr": "yes",
+        "gdpr": null,
         "hipaa": "yes",
         "eu_data_residency": null,
         "uk_data_residency": null,
@@ -4466,8 +4468,7 @@
           "soc2": "https://cursor.com/security",
           "iso27001": "https://cursor.com/security",
           "iso42001": "https://cursor.com/security",
-          "gdpr": "https://cursor.com/docs/enterprise",
-          "hipaa": "https://cursor.com/docs/enterprise/security-hardening",
+          "hipaa": "https://docs.grok.com/build/agents-window/enterprise/security-hardening",
           "ai_training": "https://cursor.com/security"
         }
       }
@@ -4562,7 +4563,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://github.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -4686,7 +4687,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": "https://compliance.elevenlabs.io/subprocessors",
         "dpa_url": null,
@@ -4775,7 +4776,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.freeagent.com/features/security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -4867,7 +4868,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -4967,7 +4968,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5026,7 +5027,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://dext.com/en/information-security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5118,7 +5119,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5197,7 +5198,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://gocardless.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5272,7 +5273,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.brighthr.com/security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5362,7 +5363,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.breathehr.com/en-gb/hr-software/security-reliability",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5437,7 +5438,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.charliehr.com/hr-online/security/by-design",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5499,7 +5500,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://rotacloud.com/security-services/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5570,7 +5571,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.deputy.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5659,7 +5660,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://capsulecrm.com/security/",
         "subprocessors_url": "https://capsulecrm.com/dpa/subprocessors/",
         "dpa_url": "https://capsulecrm.com/dpa/",
@@ -5735,7 +5736,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": "https://www.synthesia.io/legal/subprocessors",
         "dpa_url": null,
@@ -5807,7 +5808,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5891,7 +5892,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://trust.salesforce.com/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -5974,7 +5975,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.zoho.com/security.html",
         "subprocessors_url": "https://www.zoho.com/privacy/sub-processors.html",
         "dpa_url": null,
@@ -6047,7 +6048,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.freshworks.com/security/",
         "subprocessors_url": "https://www.freshworks.com/privacy/sub-processor/",
         "dpa_url": null,
@@ -6137,7 +6138,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.helpscout.com/company/legal/security/",
         "subprocessors_url": "https://www.helpscout.com/company/legal/sub-processors/",
         "dpa_url": "https://www.helpscout.com/company/legal/dpa/",
@@ -6193,7 +6194,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.klaviyo.com/trust",
         "subprocessors_url": "https://www.klaviyo.com/legal/subprocessors",
         "dpa_url": "https://www.klaviyo.com/legal/data-processing-agreement",
@@ -6275,7 +6276,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.activecampaign.com/security",
         "subprocessors_url": "https://www.activecampaign.com/legal/subprocessors",
         "dpa_url": null,
@@ -6344,7 +6345,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.brevo.com/features/data-security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -6361,8 +6362,12 @@
         "notes": null,
         "evidence": {
           "iso27001": "https://www.brevo.com/features/data-security/",
-          "gdpr": "https://www.brevo.com/features/data-security/"
-        }
+          "gdpr": "https://www.brevo.com/features/data-security/",
+          "eu_data_residency": "https://www.brevo.com/features/data-security/"
+        },
+        "needs_review": [
+          "eu_data_residency"
+        ]
       }
     },
     {
@@ -6397,25 +6402,22 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
-        "trust_url": "https://www.mailerlite.com/trust-page",
+        "checked": "2026-12-02",
+        "trust_url": null,
         "subprocessors_url": null,
-        "dpa_url": "https://www.mailerlite.com/legal/data-processing-agreement",
+        "dpa_url": null,
         "soc2": null,
         "iso27001": null,
         "iso42001": null,
         "cyber_essentials": null,
-        "pci_dss": "yes",
-        "gdpr": "yes",
+        "pci_dss": null,
+        "gdpr": null,
         "hipaa": null,
         "eu_data_residency": null,
         "uk_data_residency": null,
         "ai_training": null,
         "notes": "ISO 27001 statement found refers to its storage provider.",
-        "evidence": {
-          "pci_dss": "https://www.mailerlite.com/trust-page",
-          "gdpr": "https://www.mailerlite.com/trust-page"
-        }
+        "evidence": {}
       }
     },
     {
@@ -6470,7 +6472,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.hootsuite.com/security",
         "subprocessors_url": "https://www.hootsuite.com/legal/subprocessor-list",
         "dpa_url": null,
@@ -6533,7 +6535,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://sproutsocial.com/security/",
         "subprocessors_url": "https://sproutsocial.com/legal/subprocessors/",
         "dpa_url": null,
@@ -6601,7 +6603,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -6668,7 +6670,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -6750,7 +6752,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": "https://ahrefs.com/legal/data-processing-addendum",
@@ -6849,7 +6851,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -6928,7 +6930,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.jotform.com/security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -6986,7 +6988,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.surveymonkey.com/mp/legal/security/",
         "subprocessors_url": "https://www.surveymonkey.com/mp/legal/subprocessor-list/",
         "dpa_url": null,
@@ -7052,7 +7054,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.docusign.com/trust",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7124,7 +7126,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7254,7 +7256,7 @@
       ],
       "prices_include_vat": true,
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7318,7 +7320,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.grammarly.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7391,7 +7393,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://otter.ai/privacy-security",
         "subprocessors_url": "https://otter.ai/legal/subprocessors",
         "dpa_url": null,
@@ -7460,7 +7462,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.descript.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7525,15 +7527,15 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.smartsheet.com/legal/security",
-        "subprocessors_url": null,
+        "subprocessors_url": "https://www.smartsheet.com/legal/subprocessors",
         "dpa_url": null,
         "soc2": "yes",
         "iso27001": "yes",
         "iso42001": "yes",
         "cyber_essentials": null,
-        "pci_dss": null,
+        "pci_dss": "yes",
         "gdpr": "yes",
         "hipaa": "yes",
         "eu_data_residency": "yes",
@@ -7544,6 +7546,7 @@
           "soc2": "https://www.smartsheet.com/trust",
           "iso27001": "https://www.smartsheet.com/trust",
           "iso42001": "https://www.smartsheet.com/trust",
+          "pci_dss": "https://www.smartsheet.com/legal/subprocessors",
           "gdpr": "https://www.smartsheet.com/trust",
           "hipaa": "https://www.smartsheet.com/legal/security",
           "eu_data_residency": "https://www.smartsheet.com/trust"
@@ -7596,7 +7599,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.wrike.com/security/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7680,7 +7683,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://37signals.com/policies/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7746,7 +7749,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.todoist.com/security",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7858,7 +7861,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": null,
         "subprocessors_url": null,
         "dpa_url": null,
@@ -7944,7 +7947,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://bitwarden.com/solutions/agentic-ai-security/",
         "subprocessors_url": "https://bitwarden.com/help/subprocessors/",
         "dpa_url": null,
@@ -8008,7 +8011,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.deel.com/security/",
         "subprocessors_url": null,
         "dpa_url": "https://www.deel.com/legal/data-processing-addendum/",
@@ -8068,7 +8071,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://contentsquare.com/trust-center/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -8120,7 +8123,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://posthog.com/handbook/company/security",
         "subprocessors_url": null,
         "dpa_url": "https://posthog.com/dpa",
@@ -8208,7 +8211,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.digitalocean.com/security",
         "subprocessors_url": null,
         "dpa_url": "https://www.digitalocean.com/legal/data-processing-agreement",
@@ -8287,7 +8290,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
         "subprocessors_url": null,
         "dpa_url": null,
@@ -8365,7 +8368,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://resend.com/security",
         "subprocessors_url": "https://resend.com/legal/subprocessors",
         "dpa_url": "https://resend.com/legal/dpa",
@@ -8445,7 +8448,7 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://www.perplexity.ai/hub/security",
         "subprocessors_url": "https://www.perplexity.ai/hub/legal/sub-processor-notification-subscription",
         "dpa_url": "https://www.perplexity.ai/hub/legal/dpa",
@@ -8518,11 +8521,11 @@
         }
       ],
       "compliance": {
-        "checked": "2026-11-25",
+        "checked": "2026-12-02",
         "trust_url": "https://lovable.dev/security",
         "subprocessors_url": null,
         "dpa_url": null,
-        "soc2": "yes",
+        "soc2": "type2",
         "iso27001": "yes",
         "iso42001": null,
         "cyber_essentials": null,

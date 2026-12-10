@@ -1,7 +1,7 @@
 {
  "clickup": {
   "id": "clickup",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://clickup.com",
   "pages": [
    {
@@ -107,7 +107,7 @@
  },
  "slack": {
   "id": "slack",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://slack.com",
   "pages": [
    {
@@ -144,7 +144,7 @@
    },
    {
     "url": "https://slack.com/intl/en-gb/trust/security",
-    "status": 200
+    "status": 429
    },
    {
     "url": "https://slack.com/intl/en-gb/trust/privacy/privacy-policy",
@@ -225,7 +225,7 @@
  },
  "linear": {
   "id": "linear",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://linear.app",
   "pages": [
    {
@@ -321,7 +321,7 @@
  },
  "asana": {
   "id": "asana",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://asana.com",
   "pages": [
    {
@@ -449,7 +449,7 @@
  },
  "monday": {
   "id": "monday",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://monday.com",
   "pages": [
    {
@@ -577,7 +577,7 @@
  },
  "trello": {
   "id": "trello",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.atlassian.com",
   "pages": [
    {
@@ -679,7 +679,7 @@
  },
  "notion": {
   "id": "notion",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.notion.com",
   "pages": [
    {
@@ -697,6 +697,10 @@
    {
     "url": "https://www.notion.com/privacy",
     "status": 401
+   },
+   {
+    "url": "https://www.notion.com/product/ai/use-cases/respond-to-security-alerts-faster",
+    "status": 200
    },
    {
     "url": "https://app.notion.com/p/28ffdd083dc3473e9c2da6ec011b58ac",
@@ -724,10 +728,6 @@
    },
    {
     "url": "https://trust.notion.com/subprocessors",
-    "status": 200
-   },
-   {
-    "url": "https://trust.notion.com/terms-and-privacy",
     "status": 200
    }
   ],
@@ -807,7 +807,7 @@
  },
  "airtable": {
   "id": "airtable",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.airtable.com",
   "pages": [
    {
@@ -903,7 +903,7 @@
  },
  "calendly": {
   "id": "calendly",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://calendly.com",
   "pages": [
    {
@@ -1005,7 +1005,7 @@
  },
  "zoom": {
   "id": "zoom",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.zoom.com",
   "pages": [
    {
@@ -1141,7 +1141,7 @@
  },
  "miro": {
   "id": "miro",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://miro.com",
   "pages": [
    {
@@ -1273,7 +1273,7 @@
  },
  "jira": {
   "id": "jira",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.atlassian.com",
   "pages": [
    {
@@ -1375,7 +1375,7 @@
  },
  "confluence": {
   "id": "confluence",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.atlassian.com",
   "pages": [
    {
@@ -1477,7 +1477,7 @@
  },
  "loom": {
   "id": "loom",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.loom.com",
   "pages": [
    {
@@ -1579,7 +1579,7 @@
  },
  "render": {
   "id": "render",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://render.com",
   "pages": [
    {
@@ -1663,7 +1663,7 @@
  },
  "gitlab": {
   "id": "gitlab",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://about.gitlab.com",
   "pages": [
    {
@@ -1783,7 +1783,7 @@
  },
  "supabase": {
   "id": "supabase",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://supabase.com",
   "pages": [
    {
@@ -1911,7 +1911,7 @@
  },
  "github": {
   "id": "github",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://github.com",
   "pages": [
    {
@@ -1989,7 +1989,7 @@
  },
  "railway": {
   "id": "railway",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://railway.com",
   "pages": [
    {
@@ -1998,7 +1998,7 @@
    },
    {
     "url": "https://security.railway.com/",
-    "status": 503
+    "status": 0
    },
    {
     "url": "https://railway.com/legal/security",
@@ -2081,7 +2081,7 @@
  },
  "vercel": {
   "id": "vercel",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://vercel.com",
   "pages": [
    {
@@ -2191,6 +2191,16 @@
      "snippet": "Privacy Laws, including the General Data Protection Regulation (&quot;GDPR&quot;). Vercel acts as a data controller for personal information tha"
     }
    ],
+   "baa": [
+    {
+     "url": "https://vercel.com/legal/privacy-notice",
+     "snippet": "ort Terms Enterprise Service Level Agreement Data Processing Addendum Business Associate Agreement DORA Addendum Notices and License Information Partners Integrations M"
+    },
+    {
+     "url": "https://vercel.com/legal/dpa",
+     "snippet": "ort Terms Enterprise Service Level Agreement Data Processing Addendum Business Associate Agreement DORA Addendum Notices and License Information Partners Integrations M"
+    }
+   ],
    "ai_opt_out": [
     {
      "url": "https://vercel.com/legal/privacy-notice",
@@ -2211,7 +2221,7 @@
  },
  "netlify": {
   "id": "netlify",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.netlify.com",
   "pages": [
    {
@@ -2276,7 +2286,7 @@
     },
     {
      "url": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
-     "snippet": "t VPAT Access on request Threat Intelligence Policy Access on request SOC 2 Type II Report 2026 Access on request Security and Architecture Overview Acce"
+     "snippet": "ow. Get access Netlify is reviewed and trusted by Compliance programs SOC 2 Type II Independent audit of our security, availability, and confidentiality"
     }
    ],
    "soc2": [
@@ -2286,7 +2296,7 @@
     },
     {
      "url": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
-     "snippet": "t VPAT Access on request Threat Intelligence Policy Access on request SOC 2 Type II Report 2026 Access on request Security and Architecture Overv"
+     "snippet": "ow. Get access Netlify is reviewed and trusted by Compliance programs SOC 2 Type II Independent audit of our security, availability, and confiden"
     }
    ],
    "iso27001": [
@@ -2296,7 +2306,7 @@
     },
     {
      "url": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
-     "snippet": "request SOC 2 Type II Bridge Letter – November 2026 Access on request ISO/IEC 27001 & 27018 – Surveillance Audit Report – 2026 Access on request ISO/IEC"
+     "snippet": "nt audit of our security, availability, and confidentiality controls. ISO/IEC 27001 Certified information security management system. ISO/IEC 27018:2019"
     }
    ],
    "pci_dss": [
@@ -2306,7 +2316,7 @@
     },
     {
      "url": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
-     "snippet": "ess on request Penetration Test – Executive Summary Access on request PCI DSS – Quarterly ASV Scan Report - Oct 2026 Access on request PCI DSS – Qu"
+     "snippet": "tration Test Regular third-party penetration testing of our platform. PCI DSS Compliance with the Payment Card Industry Data Security Standard. PCI"
     }
    ],
    "hipaa": [
@@ -2316,7 +2326,7 @@
     },
     {
      "url": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
-     "snippet": "ess Continuity & Disaster Recovery – Testing Report Access on request HIPAA Security Rule at Netlify Access on request HIPAA – Security and Breac"
+     "snippet": "on Regulation. CCPA Aligned with the California Consumer Privacy Act. HIPAA Safeguards for handling protected health information. DORA Aligned wi"
     }
    ],
    "gdpr": [
@@ -2326,7 +2336,7 @@
     },
     {
      "url": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
-     "snippet": "ow. Get access Netlify is reviewed and trusted by Compliance programs GDPR Aligned with the EU General Data Protection Regulation. Document inve"
+     "snippet": "th version 4.0.0 of the Payment Card Industry Data Security Standard. GDPR Aligned with the EU General Data Protection Regulation. CCPA Aligned"
     }
    ],
    "baa": [
@@ -2349,7 +2359,7 @@
  },
  "canva": {
   "id": "canva",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.canva.com",
   "pages": [
    {
@@ -2386,7 +2396,7 @@
  },
  "neon": {
   "id": "neon",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://neon.com",
   "pages": [
    {
@@ -2447,13 +2457,13 @@
    "soc2_type2": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Build an MCP server for"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres dev"
     }
    ],
    "soc2": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Build an MCP ser"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Post"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
@@ -2463,7 +2473,7 @@
    "iso27001": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Build an MCP server for your app wi"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres developers sti"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
@@ -2479,17 +2489,17 @@
    "hipaa": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Build an MCP server for your app with a few prom"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres developers still make these"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
-     "snippet": "HIPAA Compliance - Neon Docs Skip to main content Build an MCP server for y"
+     "snippet": "HIPAA Compliance - Neon Docs Skip to main content Even senior Postgres deve"
     }
    ],
    "gdpr": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Build an MCP server for your app with a f"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres developers still mak"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
@@ -2506,7 +2516,7 @@
  },
  "webflow": {
   "id": "webflow",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://webflow.com",
   "pages": [
    {
@@ -2539,7 +2549,7 @@
  },
  "sentry": {
   "id": "sentry",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://sentry.io",
   "pages": [
    {
@@ -2647,7 +2657,7 @@
  },
  "framer": {
   "id": "framer",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.framer.com",
   "pages": [
    {
@@ -2739,7 +2749,7 @@
  },
  "kit": {
   "id": "kit",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://kit.com",
   "pages": [
    {
@@ -2768,6 +2778,14 @@
    },
    {
     "url": "https://kit.com/privacy",
+    "status": 200
+   },
+   {
+    "url": "https://kit.com/dpa",
+    "status": 403
+   },
+   {
+    "url": "https://kit.com/gdpr",
     "status": 403
    }
   ],
@@ -2776,11 +2794,18 @@
    "dpa_url": null,
    "trust_url": null
   },
-  "hits": {}
+  "hits": {
+   "gdpr": [
+    {
+     "url": "https://kit.com/privacy",
+     "snippet": "vertisers Contact us YouTube Facebook Privacy Policy Terms of Service GDPR Imprint Kit © 2026"
+    }
+   ]
+  }
  },
  "buffer": {
   "id": "buffer",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://buffer.com",
   "pages": [
    {
@@ -2824,7 +2849,7 @@
  },
  "postman": {
   "id": "postman",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.postman.com",
   "pages": [
    {
@@ -2934,7 +2959,7 @@
  },
  "hubspot-marketing": {
   "id": "hubspot-marketing",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.hubspot.com",
   "pages": [
    {
@@ -3042,7 +3067,7 @@
  },
  "intercom": {
   "id": "intercom",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.intercom.com",
   "pages": [
    {
@@ -3070,10 +3095,6 @@
     "status": 200
    },
    {
-    "url": "https://www.intercom.com/en/security",
-    "status": 200
-   },
-   {
     "url": "https://www.intercom.com/legal/data-processing-agreement",
     "status": 200
    },
@@ -3091,6 +3112,10 @@
    },
    {
     "url": "https://www.intercom.com/legal/subprocessors-list/old",
+    "status": 200
+   },
+   {
+    "url": "https://www.intercom.com/legal/privacy/old",
     "status": 200
    }
   ],
@@ -3166,7 +3191,7 @@
  },
  "pipedrive": {
   "id": "pipedrive",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.pipedrive.com",
   "pages": [
    {
@@ -3238,7 +3263,7 @@
  },
  "zendesk": {
   "id": "zendesk",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.zendesk.com",
   "pages": [
    {
@@ -3339,7 +3364,7 @@
    "cyber_essentials": [
     {
      "url": "https://www.zendesk.com/trust-center/",
-     "snippet": "esk.com . FedRAMP 20x Class C View FedRAMP 20x Class C details here . Cyber Essentials Plus Cyber Essentials Plus is a UK government-backed certification th"
+     "snippet": "5 Class B FedRAMP 20x Class C View FedRAMP 20x Class C details here . Cyber Essentials Plus Cyber Essentials Plus is a UK government-backed certification th"
     }
    ],
    "pci_dss": [
@@ -3382,7 +3407,7 @@
  },
  "mailchimp": {
   "id": "mailchimp",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://mailchimp.com",
   "pages": [
    {
@@ -3400,10 +3425,6 @@
    {
     "url": "https://mailchimp.com/privacy",
     "status": 404
-   },
-   {
-    "url": "https://mailchimp.com/resources/ai-detection",
-    "status": 200
    },
    {
     "url": "https://mailchimp.com/gdpr",
@@ -3432,6 +3453,10 @@
    {
     "url": "https://www.intuit.com/privacy/responsible-ai",
     "status": 200
+   },
+   {
+    "url": "https://accounts-help.intuit.com/app/privacy",
+    "status": 200
    }
   ],
   "links": {
@@ -3446,8 +3471,8 @@
      "snippet": "p? Product Updates Email Marketing Transactional Email How We Compare GDPR Compliance Security Status Mobile App Resources Marketing Library Fre"
     },
     {
-     "url": "https://mailchimp.com/resources/ai-detection/",
-     "snippet": "p? Product Updates Email Marketing Transactional Email How We Compare GDPR Compliance Security Status Mobile App Resources Marketing Library Fre"
+     "url": "https://mailchimp.com/gdpr/",
+     "snippet": "How Mailchimp is GDPR Compliant in the EU | Mailchimp Skip to main content Join Mailchimp w"
     }
    ],
    "eu_residency": [
@@ -3478,7 +3503,7 @@
  },
  "shopify": {
   "id": "shopify",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.shopify.com",
   "pages": [
    {
@@ -3503,7 +3528,7 @@
    },
    {
     "url": "https://admin.shopify.com/signup?locale=en&amp;language=en&amp;signup_page=https%3A%2F%2Fwww.shopify.com%2Fsecurity&amp;signup_types%5B%5D=paid_trial_experience",
-    "status": 0
+    "status": 403
    },
    {
     "url": "https://www.shopify.com/security/pci-compliant",
@@ -3580,7 +3605,7 @@
  },
  "squarespace": {
   "id": "squarespace",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.squarespace.com",
   "pages": [
    {
@@ -3664,7 +3689,7 @@
  },
  "google-workspace": {
   "id": "google-workspace",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://workspace.google.com",
   "pages": [
    {
@@ -3772,7 +3797,7 @@
  },
  "wix": {
   "id": "wix",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.wix.com",
   "pages": [
    {
@@ -3888,7 +3913,7 @@
  },
  "xero": {
   "id": "xero",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.xero.com",
   "pages": [
    {
@@ -3986,7 +4011,7 @@
  },
  "1password": {
   "id": "1password",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://1password.com",
   "pages": [
    {
@@ -4092,7 +4117,7 @@
  },
  "make": {
   "id": "make",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.make.com",
   "pages": [
    {
@@ -4154,7 +4179,7 @@
  },
  "dropbox": {
   "id": "dropbox",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.dropbox.com",
   "pages": [
    {
@@ -4266,7 +4291,7 @@
  },
  "figma": {
   "id": "figma",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.figma.com",
   "pages": [
    {
@@ -4390,7 +4415,7 @@
  },
  "zapier": {
   "id": "zapier",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://zapier.com",
   "pages": [
    {
@@ -4488,7 +4513,7 @@
  },
  "chatgpt": {
   "id": "chatgpt",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://openai.com",
   "pages": [
    {
@@ -4638,7 +4663,7 @@
  },
  "claude": {
   "id": "claude",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.anthropic.com",
   "pages": [
    {
@@ -4732,7 +4757,7 @@
  },
  "sage-accounting": {
   "id": "sage-accounting",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.sage.com",
   "pages": [
    {
@@ -4773,7 +4798,7 @@
  },
  "cursor": {
   "id": "cursor",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://cursor.com",
   "pages": [
    {
@@ -4786,7 +4811,7 @@
    },
    {
     "url": "https://cursor.com/legal/subprocessors",
-    "status": 200
+    "status": 404
    },
    {
     "url": "https://cursor.com/privacy",
@@ -4826,7 +4851,7 @@
    }
   ],
   "links": {
-   "subprocessors_url": "https://cursor.com/legal/subprocessors",
+   "subprocessors_url": "https://trust.cursor.com/subprocessors",
    "dpa_url": null,
    "trust_url": "https://cursor.com/security"
   },
@@ -4883,35 +4908,29 @@
    ],
    "hipaa": [
     {
-     "url": "https://cursor.com/docs/enterprise/security-hardening",
-     "snippet": "Safeguards Pooled Usage Compliance & Monitoring OpenTelemetry Export HIPAA BAA Deployment Patterns Service Accounts Billing Groups Security and"
+     "url": "https://docs.grok.com/build/agents-window/enterprise/security-hardening",
+     "snippet": "rations Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and"
     },
     {
-     "url": "https://cursor.com/docs/enterprise",
-     "snippet": "Safeguards Pooled Usage Compliance & Monitoring OpenTelemetry Export HIPAA BAA Deployment Patterns Service Accounts Billing Groups Security and"
+     "url": "https://docs.grok.com/build/agents-window/enterprise",
+     "snippet": "rations Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and"
     }
    ],
    "baa": [
     {
-     "url": "https://cursor.com/docs/enterprise/security-hardening",
-     "snippet": "uards Pooled Usage Compliance & Monitoring OpenTelemetry Export HIPAA BAA Deployment Patterns Service Accounts Billing Groups Security and Priv"
+     "url": "https://docs.grok.com/build/agents-window/enterprise/security-hardening",
+     "snippet": "s Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and priv"
     },
     {
-     "url": "https://cursor.com/docs/enterprise",
-     "snippet": "uards Pooled Usage Compliance & Monitoring OpenTelemetry Export HIPAA BAA Deployment Patterns Service Accounts Billing Groups Security and Priv"
-    }
-   ],
-   "gdpr": [
-    {
-     "url": "https://cursor.com/docs/enterprise",
-     "snippet": "ew - Data handling and privacy guarantees Data Processing Agreement - GDPR-compliant DPA with data protection commitments Our certifications inc"
+     "url": "https://docs.grok.com/build/agents-window/enterprise",
+     "snippet": "s Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and priv"
     }
    ]
   }
  },
  "quickbooks-uk": {
   "id": "quickbooks-uk",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://quickbooks.intuit.com",
   "pages": [
    {
@@ -4924,23 +4943,23 @@
    },
    {
     "url": "https://quickbooks.intuit.com/uk/security/",
-    "status": 503
+    "status": 0
    },
    {
     "url": "https://quickbooks.intuit.com/security",
-    "status": 503
+    "status": 0
    },
    {
     "url": "https://quickbooks.intuit.com/trust",
-    "status": 503
+    "status": 0
    },
    {
     "url": "https://quickbooks.intuit.com/legal/subprocessors",
-    "status": 503
+    "status": 0
    },
    {
     "url": "https://quickbooks.intuit.com/privacy",
-    "status": 503
+    "status": 0
    }
   ],
   "links": {
@@ -4952,7 +4971,7 @@
  },
  "elevenlabs": {
   "id": "elevenlabs",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://elevenlabs.io",
   "pages": [
    {
@@ -5020,7 +5039,7 @@
  },
  "github-copilot": {
   "id": "github-copilot",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://github.com",
   "pages": [
    {
@@ -5104,7 +5123,7 @@
  },
  "freeagent": {
   "id": "freeagent",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.freeagent.com",
   "pages": [
    {
@@ -5117,7 +5136,7 @@
    },
    {
     "url": "https://www.freeagent.com/security/",
-    "status": 404
+    "status": 403
    },
    {
     "url": "https://www.freeagent.com/trust",
@@ -5188,7 +5207,7 @@
  },
  "dext": {
   "id": "dext",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://dext.com",
   "pages": [
    {
@@ -5280,7 +5299,7 @@
  },
  "tide": {
   "id": "tide",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.tide.co",
   "pages": [
    {
@@ -5334,7 +5353,7 @@
  },
  "gocardless": {
   "id": "gocardless",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://gocardless.com",
   "pages": [
    {
@@ -5416,7 +5435,7 @@
  },
  "breathe-hr": {
   "id": "breathe-hr",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.breathehr.com",
   "pages": [
    {
@@ -5516,7 +5535,7 @@
  },
  "brighthr": {
   "id": "brighthr",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.brighthr.com",
   "pages": [
    {
@@ -5602,7 +5621,7 @@
  },
  "charliehr": {
   "id": "charliehr",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.charliehr.com",
   "pages": [
    {
@@ -5635,22 +5654,6 @@
    },
    {
     "url": "https://www.charliehr.com/gdpr",
-    "status": 200
-   },
-   {
-    "url": "https://www.charliehr.com/hr-online/security/data-protection",
-    "status": 200
-   },
-   {
-    "url": "https://www.charliehr.com/hr-online/security/security-measures",
-    "status": 200
-   },
-   {
-    "url": "https://www.charliehr.com/hr-online/security/permissions-authorisation",
-    "status": 200
-   },
-   {
-    "url": "https://www.charliehr.com/hr-online/security/privacy-policy",
     "status": 200
    }
   ],
@@ -5694,7 +5697,7 @@
  },
  "rotacloud": {
   "id": "rotacloud",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://rotacloud.com",
   "pages": [
    {
@@ -5754,7 +5757,7 @@
  },
  "deputy": {
   "id": "deputy",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.deputy.com",
   "pages": [
    {
@@ -5856,7 +5859,7 @@
  },
  "synthesia": {
   "id": "synthesia",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.synthesia.io",
   "pages": [
    {
@@ -5960,7 +5963,7 @@
  },
  "pleo": {
   "id": "pleo",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.pleo.io",
   "pages": [
    {
@@ -6009,7 +6012,7 @@
  },
  "capsule-crm": {
   "id": "capsule-crm",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://capsulecrm.com",
   "pages": [
    {
@@ -6115,7 +6118,7 @@
  },
  "zoho-crm": {
   "id": "zoho-crm",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.zoho.com",
   "pages": [
    {
@@ -6135,7 +6138,7 @@
     "status": 200
    },
    {
-    "url": "https://www.zoho.com/privacy-commitment.html?src=zindex",
+    "url": "https://www.zoho.com/privacy-commitment.html?ireft=zindex",
     "status": 200
    },
    {
@@ -6245,7 +6248,7 @@
  },
  "help-scout": {
   "id": "help-scout",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.helpscout.com",
   "pages": [
    {
@@ -6329,7 +6332,7 @@
  },
  "freshdesk": {
   "id": "freshdesk",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.freshworks.com",
   "pages": [
    {
@@ -6401,7 +6404,7 @@
  },
  "brevo": {
   "id": "brevo",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.brevo.com",
   "pages": [
    {
@@ -6438,20 +6441,26 @@
    "iso27001": [
     {
      "url": "https://www.brevo.com/features/data-security/",
-     "snippet": "ted in the EU, your account data is encrypted before being backed up. ISO 27001:2022-certified Your data is protected by multi-factor authentication,"
+     "snippet": "build recurring revenue Trust About Brevo Success stories Security & ISO 27001 GDPR & CCPA Reviews & awards Compare Brevo vs Mailchimp Brevo vs Klav"
     }
    ],
    "gdpr": [
     {
      "url": "https://www.brevo.com/features/data-security/",
-     "snippet": "nsure the privacy of user data with implemeted practices that support GDPR, CASL, CCPA. Brevo data security in action Enhanced data protection Y"
+     "snippet": "per Hub API Quickstart SDKs CLI Webhooks Events API Hosted in the EU, GDPR and CCPA compliant, with built-in guardrails for AI agents Why Brevo?"
+    }
+   ],
+   "eu_residency": [
+    {
+     "url": "https://www.brevo.com/features/data-security/",
+     "snippet": "ectors Docs Developer Hub API Quickstart SDKs CLI Webhooks Events API Hosted in the EU, GDPR and CCPA compliant, with built-in guardrails for AI agents Why"
     }
    ]
   }
  },
  "klaviyo": {
   "id": "klaviyo",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.klaviyo.com",
   "pages": [
    {
@@ -6563,7 +6572,7 @@
  },
  "salesforce": {
   "id": "salesforce",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.salesforce.com",
   "pages": [
    {
@@ -6635,7 +6644,7 @@
  },
  "later": {
   "id": "later",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://later.com",
   "pages": [
    {
@@ -6672,7 +6681,7 @@
  },
  "semrush": {
   "id": "semrush",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.semrush.com",
   "pages": [
    {
@@ -6724,7 +6733,7 @@
  },
  "activecampaign": {
   "id": "activecampaign",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.activecampaign.com",
   "pages": [
    {
@@ -6808,7 +6817,7 @@
  },
  "ahrefs": {
   "id": "ahrefs",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://ahrefs.com",
   "pages": [
    {
@@ -6876,7 +6885,7 @@
  },
  "hootsuite": {
   "id": "hootsuite",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.hootsuite.com",
   "pages": [
    {
@@ -6972,7 +6981,7 @@
  },
  "sprout-social": {
   "id": "sprout-social",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://sproutsocial.com",
   "pages": [
    {
@@ -7096,7 +7105,7 @@
  },
  "microsoft-365-business": {
   "id": "microsoft-365-business",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.microsoft.com",
   "pages": [
    {
@@ -7214,7 +7223,7 @@
  },
  "typeform": {
   "id": "typeform",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.typeform.com",
   "pages": [
    {
@@ -7251,7 +7260,7 @@
  },
  "mailerlite": {
   "id": "mailerlite",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.mailerlite.com",
   "pages": [
    {
@@ -7276,58 +7285,27 @@
    },
    {
     "url": "https://www.mailerlite.com/privacy",
-    "status": 200
+    "status": 429
    },
    {
     "url": "https://www.mailerlite.com/legal/privacy-policy",
-    "status": 200
+    "status": 429
    },
    {
     "url": "https://www.mailerlite.com/trust-page",
-    "status": 200
-   },
-   {
-    "url": "https://www.mailerlite.com/legal/data-processing-agreement",
-    "status": 200
+    "status": 429
    }
   ],
   "links": {
    "subprocessors_url": null,
-   "dpa_url": "https://www.mailerlite.com/legal/data-processing-agreement",
-   "trust_url": "https://www.mailerlite.com/trust-page"
+   "dpa_url": null,
+   "trust_url": null
   },
-  "hits": {
-   "iso27001": [
-    {
-     "url": "https://www.mailerlite.com/legal/privacy-policy",
-     "snippet": "the European Union and has information storage security certificate (ISO 27001) so you can rest assured that your Subscribers data is safe with us."
-    },
-    {
-     "url": "https://www.mailerlite.com/trust-page",
-     "snippet": "isks and ensure business continuity following the requirements of the ISO/IEC 27001:2022 standard. ISMS is aligned with the needs and expectations of the"
-    }
-   ],
-   "gdpr": [
-    {
-     "url": "https://www.mailerlite.com/legal/privacy-policy",
-     "snippet": "ed Kingdom, applicable to the Processing of Personal Data. 1.4. &quot;GDPR&quot; means (a) the Regulation (EU) 2016/679 of the European Parliame"
-    },
-    {
-     "url": "https://www.mailerlite.com/trust-page",
-     "snippet": "ncident detection and resolution . We continually develop tools to be GDPR compliant The MailerLite team continues developing new features that"
-    }
-   ],
-   "pci_dss": [
-    {
-     "url": "https://www.mailerlite.com/trust-page",
-     "snippet": "processing vendors are Payment Card Industry Data Security Standard (PCI-DSS) compliant. Data privacy frameworks MailerLite, Inc., providing servi"
-    }
-   ]
-  }
+  "hits": {}
  },
  "pandadoc": {
   "id": "pandadoc",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.pandadoc.com",
   "pages": [
    {
@@ -7364,7 +7342,7 @@
  },
  "adobe-creative-cloud": {
   "id": "adobe-creative-cloud",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.adobe.com",
   "pages": [
    {
@@ -7397,7 +7375,7 @@
  },
  "otter": {
   "id": "otter",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://otter.ai",
   "pages": [
    {
@@ -7481,7 +7459,7 @@
  },
  "docusign": {
   "id": "docusign",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.docusign.com",
   "pages": [
    {
@@ -7579,7 +7557,7 @@
  },
  "surveymonkey": {
   "id": "surveymonkey",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.surveymonkey.com",
   "pages": [
    {
@@ -7713,7 +7691,7 @@
  },
  "smartsheet": {
   "id": "smartsheet",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.smartsheet.com",
   "pages": [
    {
@@ -7726,7 +7704,7 @@
    },
    {
     "url": "https://www.smartsheet.com/legal/subprocessors",
-    "status": 406
+    "status": 200
    },
    {
     "url": "https://www.smartsheet.com/privacy",
@@ -7746,27 +7724,27 @@
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-general",
-    "status": 406
+    "status": 200
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-general-table",
-    "status": 406
+    "status": 200
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-services",
-    "status": 406
+    "status": 200
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-services-table",
-    "status": 406
+    "status": 200
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-US",
-    "status": 406
+    "status": 200
    }
   ],
   "links": {
-   "subprocessors_url": null,
+   "subprocessors_url": "https://www.smartsheet.com/legal/subprocessors",
    "dpa_url": null,
    "trust_url": "https://www.smartsheet.com/legal/security"
   },
@@ -7814,12 +7792,18 @@
      "url": "https://www.smartsheet.com/trust",
      "snippet": "ent: AWS GovCloud West region (Oregon) Smartsheet EU environment: AWS EU regions (Germany/Ireland) Smartsheet AU environment How does Smartsheet ensu"
     }
+   ],
+   "pci_dss": [
+    {
+     "url": "https://www.smartsheet.com/legal/subprocessors",
+     "snippet": "ing SOC I and/or SOC II reports, vulnerability and penetration tests, PCI-DSS audits, and external security risk assessments. How does Smartsheet e"
+    }
    ]
   }
  },
  "descript": {
   "id": "descript",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.descript.com",
   "pages": [
    {
@@ -7875,7 +7859,7 @@
  },
  "grammarly": {
   "id": "grammarly",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.grammarly.com",
   "pages": [
    {
@@ -7993,7 +7977,7 @@
  },
  "box": {
   "id": "box",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.box.com",
   "pages": [
    {
@@ -8054,7 +8038,7 @@
  },
  "jotform": {
   "id": "jotform",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.jotform.com",
   "pages": [
    {
@@ -8202,7 +8186,7 @@
  },
  "basecamp": {
   "id": "basecamp",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://basecamp.com",
   "pages": [
    {
@@ -8352,7 +8336,7 @@
  },
  "bitwarden": {
   "id": "bitwarden",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://bitwarden.com",
   "pages": [
    {
@@ -8460,7 +8444,7 @@
  },
  "hotjar": {
   "id": "hotjar",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.hotjar.com",
   "pages": [
    {
@@ -8528,7 +8512,7 @@
  },
  "posthog": {
   "id": "posthog",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://posthog.com",
   "pages": [
    {
@@ -8629,7 +8613,7 @@
     },
     {
      "url": "https://posthog.com/dpa",
-     "snippet": "elog Company handbook Store Careers Trash Terms Privacy DPA generator BAA generator Subprocessors DPA? Try DP YAY ! Welcome to PostHog&#x27;s d"
+     "snippet": "elog Company handbook Store Careers Trash Terms Privacy DPA generator BAA generator Subprocessors DPA? Try DP YAY ! Welcome to PostHog&#x27;s D"
     }
    ],
    "hipaa": [
@@ -8646,7 +8630,7 @@
  },
  "deel": {
   "id": "deel",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.deel.com",
   "pages": [
    {
@@ -8726,7 +8710,7 @@
  },
  "wrike": {
   "id": "wrike",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.wrike.com",
   "pages": [
    {
@@ -8836,7 +8820,7 @@
  },
  "digitalocean": {
   "id": "digitalocean",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.digitalocean.com",
   "pages": [
    {
@@ -8946,7 +8930,7 @@
  },
  "resend": {
   "id": "resend",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://resend.com",
   "pages": [
    {
@@ -9068,7 +9052,7 @@
  },
  "cloudflare": {
   "id": "cloudflare",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.cloudflare.com",
   "pages": [
    {
@@ -9186,7 +9170,7 @@
  },
  "perplexity": {
   "id": "perplexity",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://www.perplexity.ai",
   "pages": [
    {
@@ -9294,7 +9278,7 @@
  },
  "lovable": {
   "id": "lovable",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://lovable.dev",
   "pages": [
    {
@@ -9322,11 +9306,11 @@
     "status": 200
    },
    {
-    "url": "https://trust.lovable.dev",
+    "url": "https://lovable.dev/security-issues",
     "status": 200
    },
    {
-    "url": "https://lovable.dev/security-issues",
+    "url": "https://lovable.dev/blog/a-founders-guide-to-lovable-security",
     "status": 200
    },
    {
@@ -9338,11 +9322,11 @@
     "status": 200
    },
    {
-    "url": "https://lovable.dev/login?redirect=%2Fsecurity-issues",
+    "url": "https://trust.lovable.dev",
     "status": 200
    },
    {
-    "url": "https://lovable.dev/signup?redirect=%2Fsecurity-issues",
+    "url": "https://lovable.dev/login?redirect=%2Fsecurity-issues",
     "status": 200
    }
   ],
@@ -9352,22 +9336,40 @@
    "trust_url": "https://lovable.dev/security"
   },
   "hits": {
+   "soc2_type2": [
+    {
+     "url": "https://lovable.dev/security",
+     "snippet": "man audits it, and a third party red-teams the platform each quarter. SOC 2 Type II and ISO 27001 cover general information security. Data residency Lova"
+    },
+    {
+     "url": "https://lovable.dev/blog/a-founders-guide-to-lovable-security",
+     "snippet": "nt. Compliance certifications Lovable is ISO 27001:2022 certified and SOC 2 Type II aligned, with security controls aligned to the SOC 2 Trust Services C"
+    }
+   ],
    "soc2": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "Founder security AI penetration testing Get an audit-ready report for SOC 2, ISO 27001, and investor due diligence, proving your app is secure. R"
+     "snippet": "man audits it, and a third party red-teams the platform each quarter. SOC 2 Type II and ISO 27001 cover general information security. Data reside"
+    },
+    {
+     "url": "https://lovable.dev/blog/a-founders-guide-to-lovable-security",
+     "snippet": "nt. Compliance certifications Lovable is ISO 27001:2022 certified and SOC 2 Type II aligned, with security controls aligned to the SOC 2 Trust Se"
     }
    ],
    "iso27001": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "security AI penetration testing Get an audit-ready report for SOC 2, ISO 27001, and investor due diligence, proving your app is secure. Read more Yo"
+     "snippet": "a third party red-teams the platform each quarter. SOC 2 Type II and ISO 27001 cover general information security. Data residency Lovable Cloud supp"
+    },
+    {
+     "url": "https://lovable.dev/blog/a-founders-guide-to-lovable-security",
+     "snippet": "a security or quality incident. Compliance certifications Lovable is ISO 27001:2022 certified and SOC 2 Type II aligned, with security controls alig"
     }
    ],
    "gdpr": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "curring deep scans across all workspace projects. Is Lovable SOC 2 or GDPR compliant? Lovable supports SOC 2 and GDPR requirements and provides"
+     "snippet": "so schedule security scans across their projects. Is Lovable SOC 2 or GDPR compliant? Lovable supports SOC 2 and GDPR requirements and provides"
     },
     {
      "url": "https://lovable.dev/privacy",
@@ -9377,13 +9379,13 @@
    "eu_residency": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "interfaces. Access is limited to authorized environments and actions. Data residency Lovable Cloud supports regional data hosting in the EU, US, and Asia Pacific. Customer data remains in the region you select"
+     "snippet": "rter. SOC 2 Type II and ISO 27001 cover general information security. Data residency Lovable Cloud supports regional data hosting in the EU, US, and Asia Pacific. Customer data remains in the region you select"
     }
    ],
    "ai_opt_out": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "w it&#x27;s handled. Enterprise and Business plan data is not used to train models Free and Pro plan subscribers can opt out of model training in their account settings. When we work with AI pro"
+     "snippet": "and workspace level. Enterprise and Business plan data is not used to train models Free and Pro plan subscribers can opt out of model training in their account settings. When we work with AI pro"
     },
     {
      "url": "https://lovable.dev/privacy",
@@ -9400,7 +9402,7 @@
  },
  "todoist": {
   "id": "todoist",
-  "scanned": "2026-11-25",
+  "scanned": "2026-12-02",
   "origin": "https://todoist.com",
   "pages": [
    {
