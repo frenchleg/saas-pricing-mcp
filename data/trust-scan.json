@@ -1,7 +1,7 @@
 {
  "clickup": {
   "id": "clickup",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://clickup.com",
   "pages": [
    {
@@ -14,7 +14,7 @@
    },
    {
     "url": "https://clickup.com/legal/subprocessors",
-    "status": 403
+    "status": 200
    },
    {
     "url": "https://clickup.com/privacy",
@@ -47,7 +47,7 @@
   ],
   "links": {
    "subprocessors_url": "https://clickup.com/terms/dpa/subprocessors",
-   "dpa_url": "https://clickup.com/terms/dpa",
+   "dpa_url": "https://clickup.com/terms/dpa/subprocessors",
    "trust_url": "https://clickup.com/security"
   },
   "hits": {
@@ -63,8 +63,8 @@
      "snippet": "please report it below. Report Concern Compliance End-to-End Security SOC 2 Compliance ISO Certifications Data Center Security Application Securi"
     },
     {
-     "url": "https://clickup.com/terms/privacy",
-     "snippet": "Up University Webinars Blog What&#x27;s New Developer API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2026 C"
+     "url": "https://clickup.com/terms/dpa/subprocessors",
+     "snippet": "Up University Webinars Blog What&#x27;s New Developer API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2027 C"
     }
    ],
    "iso27001": [
@@ -73,8 +73,8 @@
      "snippet": "les@clickup.com for ClickUp&#x27;s latest reports. ISO Certifications ISO 27001:2022 is considered to be the highest international standard of inform"
     },
     {
-     "url": "https://clickup.com/terms/privacy",
-     "snippet": "binars Blog What&#x27;s New Developer API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2026 ClickUp Status Securi"
+     "url": "https://clickup.com/terms/dpa/subprocessors",
+     "snippet": "binars Blog What&#x27;s New Developer API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2027 ClickUp Status Securi"
     }
    ],
    "iso42001": [
@@ -86,28 +86,28 @@
    "hipaa": [
     {
      "url": "https://clickup.com/security",
-     "snippet": "er API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2026 ClickUp Status Security Privacy Terms Cookie Prefere"
+     "snippet": "er API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2027 ClickUp Status Security Privacy Terms Cookie Prefere"
     },
     {
-     "url": "https://clickup.com/terms/privacy",
-     "snippet": "er API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2026 ClickUp Status Security Privacy Terms Cookie Prefere"
+     "url": "https://clickup.com/terms/dpa/subprocessors",
+     "snippet": "er API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2027 ClickUp Status Security Privacy Terms Cookie Prefere"
     }
    ],
    "gdpr": [
     {
      "url": "https://clickup.com/security",
-     "snippet": "7;s New Developer API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2026 ClickUp Status Security Privacy Term"
+     "snippet": "7;s New Developer API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2027 ClickUp Status Security Privacy Term"
     },
     {
-     "url": "https://clickup.com/terms/privacy",
-     "snippet": "nformation collected? Under applicable data protection law (including GDPR), you have the following rights regarding your personal data: Right t"
+     "url": "https://clickup.com/terms/dpa/subprocessors",
+     "snippet": "7;s New Developer API ClickUp MCP SOC 2 CERTIFIED ISO 27001 CERTIFIED GDPR COMPLIANT HIPAA COMPLIANT © 2027 ClickUp Status Security Privacy Term"
     }
    ]
   }
  },
  "slack": {
   "id": "slack",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://slack.com",
   "pages": [
    {
@@ -144,7 +144,7 @@
    },
    {
     "url": "https://slack.com/intl/en-gb/trust/security",
-    "status": 429
+    "status": 200
    },
    {
     "url": "https://slack.com/intl/en-gb/trust/privacy/privacy-policy",
@@ -225,7 +225,7 @@
  },
  "linear": {
   "id": "linear",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://linear.app",
   "pages": [
    {
@@ -321,7 +321,7 @@
  },
  "asana": {
   "id": "asana",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://asana.com",
   "pages": [
    {
@@ -345,7 +345,7 @@
     "status": 200
    },
    {
-    "url": "https://app.asana.com/0/ai-teammate/new?preset=compliance_audit_manager",
+    "url": "https://asana.com/features/admin-security",
     "status": 200
    },
    {
@@ -444,12 +444,18 @@
      "url": "https://asana.com/privacy",
      "snippet": "pliance for Asana is governed by Asana’s Business Associate Addendum (BAA) . For additional detail on HIPAA and Asana, please refer to the HIPA"
     }
+   ],
+   "ai_no_training": [
+    {
+     "url": "https://asana.com/features/admin-security",
+     "snippet": "ty and transparency Learn more Your data is protected Our AI partners do not use your data to train their models. Your customer data is secure too Our AI partners are re"
+    }
    ]
   }
  },
  "monday": {
   "id": "monday",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://monday.com",
   "pages": [
    {
@@ -577,7 +583,7 @@
  },
  "trello": {
   "id": "trello",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.atlassian.com",
   "pages": [
    {
@@ -652,13 +658,23 @@
     },
     {
      "url": "https://www.atlassian.com/trust/compliance/resources",
-     "snippet": "Learn more HKMA Learn more IRAP Learn more ISO 22301:2019 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+     "snippet": "22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+    }
+   ],
+   "iso42001": [
+    {
+     "url": "https://www.atlassian.com/trust/ai",
+     "snippet": "icy , Data Processing Addendum , and GDPR commitment . Is Rovo SOC 2, ISO 42001, and ISO 27001 compliant? Yes, Rovo has completed the external assess"
+    },
+    {
+     "url": "https://www.atlassian.com/trust/compliance/resources",
+     "snippet": "n more IRAP Learn more ISO 22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de"
     }
    ],
    "hipaa": [
     {
      "url": "https://www.atlassian.com/trust/ai",
-     "snippet": "rt of Atlassian&#x27;s annual compliance audit. Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
+     "snippet": "ertifications and reports in our Trust Portal . Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
     },
     {
      "url": "https://www.atlassian.com/trust/compliance/resources",
@@ -679,7 +695,7 @@
  },
  "notion": {
   "id": "notion",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.notion.com",
   "pages": [
    {
@@ -697,10 +713,6 @@
    {
     "url": "https://www.notion.com/privacy",
     "status": 401
-   },
-   {
-    "url": "https://www.notion.com/product/ai/use-cases/respond-to-security-alerts-faster",
-    "status": 200
    },
    {
     "url": "https://app.notion.com/p/28ffdd083dc3473e9c2da6ec011b58ac",
@@ -729,6 +741,10 @@
    {
     "url": "https://trust.notion.com/subprocessors",
     "status": 200
+   },
+   {
+    "url": "https://trust.notion.com/terms-and-privacy",
+    "status": 200
    }
   ],
   "links": {
@@ -744,7 +760,7 @@
     },
     {
      "url": "https://trust.notion.com/",
-     "snippet": "Notion Trust Center - SOC 2 Type II, SOC 3, ISO 27001 | Powered by Wolfia Notion Trust Center Not"
+     "snippet": "erstand how Notion safeguards your data. * Annual third-party audits: SOC 2 Type II, ISO 27001/17/18/701, HIPAA. * Annual third-party penetration"
     }
    ],
    "iso27001": [
@@ -754,7 +770,7 @@
     },
     {
      "url": "https://trust.notion.com/",
-     "snippet": "Notion Trust Center - SOC 2 Type II, SOC 3, ISO 27001 | Powered by Wolfia Notion Trust Center Notion&#x27;s security and co"
+     "snippet": "ion safeguards your data. * Annual third-party audits: SOC 2 Type II, ISO 27001/17/18/701, HIPAA. * Annual third-party penetration testing. * Bug bou"
     }
    ],
    "hipaa": [
@@ -764,13 +780,17 @@
     },
     {
      "url": "https://trust.notion.com/",
-     "snippet": "ata. * Annual third-party audits: SOC 2 Type II, ISO 27001/17/18/701, HIPAA, BSI C5. * Annual third-party penetration testing. * Bug bounty progr"
+     "snippet": "ata. * Annual third-party audits: SOC 2 Type II, ISO 27001/17/18/701, HIPAA. * Annual third-party penetration testing. * Bug bounty program throu"
     }
    ],
    "baa": [
     {
      "url": "https://www.notion.com/security",
      "snippet": "verage Notion&#x27;s Enterprise-grade HIPAA security features, with a Business Associate Agreement (BAA) available to Enterprise customers. HIPAA configuration Contact"
+    },
+    {
+     "url": "https://trust.notion.com/notion-security-trust",
+     "snippet": "HIPAA support. Enterprise customers subject to HIPAA can enter into a Business Associate Agreement with Notion. Learn more about Configuring Notion for HIPAA . Addition"
     }
    ],
    "gdpr": [
@@ -780,34 +800,24 @@
     },
     {
      "url": "https://trust.notion.com/",
-     "snippet": "lifecycle may be used, and usage must comply with data privacy laws (GDPR, HIPAA) while avoiding discrimination or bias. Securing AI program A"
+     "snippet": "t Reports PCI Merchant HIPAA K-FSI CASA AL1 CASA AL2 VPAT Regulations GDPR CCPA Trusted by OpenAI Figma Ramp Cursor Vercel NVIDIA Volvo L&#x27;O"
     }
    ],
    "soc2_type2": [
     {
      "url": "https://trust.notion.com/",
-     "snippet": "Notion Trust Center - SOC 2 Type II, SOC 3, ISO 27001 | Powered by Wolfia Notion Trust Center Notion&#x27"
+     "snippet": "erstand how Notion safeguards your data. * Annual third-party audits: SOC 2 Type II, ISO 27001/17/18/701, HIPAA. * Annual third-party penetration testing"
     },
     {
      "url": "https://www.notion.com/help/notion-ai-security-practices",
      "snippet": "ocessor page . Independently certified: Notion AI is in scope for our SOC 2 Type 2 report and ISO 27001 certification and we require equivalent standard"
-    }
-   ],
-   "ai_no_training": [
-    {
-     "url": "https://trust.notion.com/",
-     "snippet": "Notion workspace, including AI interaction inputs and outputs. Notion does not use customer data to train AI models and does not permit third parties to do so. Encryption and"
-    },
-    {
-     "url": "https://trust.notion.com/notion-security-trust",
-     "snippet": "Notion workspace, including AI interaction inputs and outputs. Notion does not use customer data to train AI models and does not permit third parties to do so. Encryption and"
     }
    ]
   }
  },
  "airtable": {
   "id": "airtable",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.airtable.com",
   "pages": [
    {
@@ -903,7 +913,7 @@
  },
  "calendly": {
   "id": "calendly",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://calendly.com",
   "pages": [
    {
@@ -951,7 +961,7 @@
     "status": 200
    },
    {
-    "url": "https://calendly.com/help/callie-data-privacy",
+    "url": "https://calendly.com/blog/data-privacy-compliance",
     "status": 200
    }
   ],
@@ -1005,7 +1015,7 @@
  },
  "zoom": {
   "id": "zoom",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.zoom.com",
   "pages": [
    {
@@ -1130,18 +1140,12 @@
      "url": "https://www.zoom.com/en/trust/legal-compliance/",
      "snippet": "ctronic transactions under the Electronic Transactions Act Learn more PCI DSS PCI compliant solution for Zoom Phone and Zoom Contact Center leverag"
     }
-   ],
-   "ai_no_training": [
-    {
-     "url": "https://www.zoom.com/en/trust/terms/",
-     "snippet": "ices, narrow the scope of Zoom&rsquo;s licenses and clarify that Zoom does not use audio, video or chat Customer Content to train its artificial intelligence models. Get in touch &#x2B;1.888.799.9666"
-    }
    ]
   }
  },
  "miro": {
   "id": "miro",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://miro.com",
   "pages": [
    {
@@ -1185,11 +1189,11 @@
     "status": 200
    },
    {
-    "url": "https://trust.miro.com/?tab=documentation",
+    "url": "https://miro.com/security-compliance-whitepaper",
     "status": 200
    },
    {
-    "url": "https://trust.miro.com/resources?s=7qbxjyqwcjtrx67rb2uny&amp;name=enterprise-guard-data-security-architecture-sheet",
+    "url": "https://trust.miro.com/?tab=overview&amp;cert=ISO+42001",
     "status": 200
    }
   ],
@@ -1202,7 +1206,7 @@
    "soc2_type2": [
     {
      "url": "https://trust.miro.com/",
-     "snippet": "Miro Trust Center - ISO 42001, ISO 27001, SOC 2 Type II | Powered by Wolfia Miro Trust Center Welcome to Miro&#x27;s Trust Ce"
+     "snippet": "7001 Certificate View Download IRAP Attestation Letter Request access SOC 2 Type II Report 2025-2026 Request access SOC 3 System and Organization Control"
     },
     {
      "url": "https://miro.com/ai-trust/",
@@ -1212,7 +1216,7 @@
    "soc2": [
     {
      "url": "https://trust.miro.com/",
-     "snippet": "Miro Trust Center - ISO 42001, ISO 27001, SOC 2 Type II | Powered by Wolfia Miro Trust Center Welcome to Miro&#x27;s"
+     "snippet": "7001 Certificate View Download IRAP Attestation Letter Request access SOC 2 Type II Report 2025-2026 Request access SOC 3 System and Organization"
     },
     {
      "url": "https://miro.com/ai-trust/",
@@ -1222,7 +1226,7 @@
    "iso27001": [
     {
      "url": "https://trust.miro.com/",
-     "snippet": "Miro Trust Center - ISO 42001, ISO 27001, SOC 2 Type II | Powered by Wolfia Miro Trust Center Welcome to Miro&"
+     "snippet": "e documents, 2 Featured ISO/IEC 42001:2023 Certificate Request access ISO/IEC 27001 Certificate View Download IRAP Attestation Letter Request access SOC"
     },
     {
      "url": "https://miro.com/ai-trust/",
@@ -1232,7 +1236,7 @@
    "iso42001": [
     {
      "url": "https://trust.miro.com/",
-     "snippet": "Miro Trust Center - ISO 42001, ISO 27001, SOC 2 Type II | Powered by Wolfia Miro Trust Center Welco"
+     "snippet": "documents Download available Download available documents, 2 Featured ISO/IEC 42001:2023 Certificate Request access ISO/IEC 27001 Certificate View Downlo"
     },
     {
      "url": "https://miro.com/ai-trust/",
@@ -1242,21 +1246,11 @@
    "cyber_essentials": [
     {
      "url": "https://trust.miro.com/",
-     "snippet": "vacy, and regulatory requirements before and during the relationship. Cyber Essentials certification Certification to the UK government-backed scheme shows"
+     "snippet": "ontrols Subprocessors Updates Certifications Microsoft SSPA DPF EU-US Cyber Essentials TISAX AL2 Trusted by Accenture Deloitte Ulta Beauty CVS Health PepsiC"
     },
     {
-     "url": "https://trust.miro.com/subprocessors",
-     "snippet": "vacy, and regulatory requirements before and during the relationship. Cyber Essentials certification Certification to the UK government-backed scheme shows"
-    }
-   ],
-   "gdpr": [
-    {
-     "url": "https://trust.miro.com/",
-     "snippet": "ational workflows to meet regulatory and compliance standards such as GDPR and CCPA. Secure data deletion Customer content is purged 30 days aft"
-    },
-    {
-     "url": "https://miro.com/ai-trust/",
-     "snippet": "arn more SOC 2 Type II SOC for Service Organizations Learn more EU/US GDPR General Data Protection Regulation Learn more IRAP Information Securi"
+     "url": "https://trust.miro.com/?tab=overview&amp;cert=ISO+42001",
+     "snippet": "ontrols Subprocessors Updates Certifications Microsoft SSPA DPF EU-US Cyber Essentials TISAX AL2 Trusted by Accenture Deloitte Ulta Beauty CVS Health PepsiC"
     }
    ],
    "eu_residency": [
@@ -1268,12 +1262,22 @@
      "url": "https://miro.com/ai-trust/",
      "snippet": ", via OAuth 2.1. AI Privacy Your data, your call Choose where data is stored with data residency in the EU, US, Australia or Japan Run Miro AI on your own model subscription, w"
     }
+   ],
+   "gdpr": [
+    {
+     "url": "https://miro.com/ai-trust/",
+     "snippet": "arn more SOC 2 Type II SOC for Service Organizations Learn more EU/US GDPR General Data Protection Regulation Learn more IRAP Information Securi"
+    },
+    {
+     "url": "https://miro.com/legal/privacy-policy/",
+     "snippet": "tractual Clauses adopted by the European Commission (article 46(2)(c) GDPR), which are available here , and which were also adopted by the UK Go"
+    }
    ]
   }
  },
  "jira": {
   "id": "jira",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.atlassian.com",
   "pages": [
    {
@@ -1348,13 +1352,23 @@
     },
     {
      "url": "https://www.atlassian.com/trust/compliance/resources",
-     "snippet": "Learn more HKMA Learn more IRAP Learn more ISO 22301:2019 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+     "snippet": "22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+    }
+   ],
+   "iso42001": [
+    {
+     "url": "https://www.atlassian.com/trust/ai",
+     "snippet": "icy , Data Processing Addendum , and GDPR commitment . Is Rovo SOC 2, ISO 42001, and ISO 27001 compliant? Yes, Rovo has completed the external assess"
+    },
+    {
+     "url": "https://www.atlassian.com/trust/compliance/resources",
+     "snippet": "n more IRAP Learn more ISO 22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de"
     }
    ],
    "hipaa": [
     {
      "url": "https://www.atlassian.com/trust/ai",
-     "snippet": "rt of Atlassian&#x27;s annual compliance audit. Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
+     "snippet": "ertifications and reports in our Trust Portal . Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
     },
     {
      "url": "https://www.atlassian.com/trust/compliance/resources",
@@ -1375,7 +1389,7 @@
  },
  "confluence": {
   "id": "confluence",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.atlassian.com",
   "pages": [
    {
@@ -1450,13 +1464,23 @@
     },
     {
      "url": "https://www.atlassian.com/trust/compliance/resources",
-     "snippet": "Learn more HKMA Learn more IRAP Learn more ISO 22301:2019 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+     "snippet": "22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+    }
+   ],
+   "iso42001": [
+    {
+     "url": "https://www.atlassian.com/trust/ai",
+     "snippet": "icy , Data Processing Addendum , and GDPR commitment . Is Rovo SOC 2, ISO 42001, and ISO 27001 compliant? Yes, Rovo has completed the external assess"
+    },
+    {
+     "url": "https://www.atlassian.com/trust/compliance/resources",
+     "snippet": "n more IRAP Learn more ISO 22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de"
     }
    ],
    "hipaa": [
     {
      "url": "https://www.atlassian.com/trust/ai",
-     "snippet": "rt of Atlassian&#x27;s annual compliance audit. Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
+     "snippet": "ertifications and reports in our Trust Portal . Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
     },
     {
      "url": "https://www.atlassian.com/trust/compliance/resources",
@@ -1477,7 +1501,7 @@
  },
  "loom": {
   "id": "loom",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.loom.com",
   "pages": [
    {
@@ -1552,7 +1576,17 @@
     },
     {
      "url": "https://www.atlassian.com/trust/compliance/resources",
-     "snippet": "Learn more HKMA Learn more IRAP Learn more ISO 22301:2019 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+     "snippet": "22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de Dados (LGPD) Learn more MAS"
+    }
+   ],
+   "iso42001": [
+    {
+     "url": "https://www.atlassian.com/trust/compliance/resources",
+     "snippet": "n more IRAP Learn more ISO 22301:2019 Learn more ISO 22301 Learn more ISO 42001:2023 Learn more ISO/IEC27001:2022 Learn more Lei Geral de Proteção de"
+    },
+    {
+     "url": "https://www.atlassian.com/trust/ai",
+     "snippet": "icy , Data Processing Addendum , and GDPR commitment . Is Rovo SOC 2, ISO 42001, and ISO 27001 compliant? Yes, Rovo has completed the external assess"
     }
    ],
    "hipaa": [
@@ -1562,7 +1596,7 @@
     },
     {
      "url": "https://www.atlassian.com/trust/ai",
-     "snippet": "rt of Atlassian&#x27;s annual compliance audit. Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
+     "snippet": "ertifications and reports in our Trust Portal . Can Rovo be used in a HIPAA-compliant manner? Yes, Rovo can be used in a HIPAA-compliant manner w"
     }
    ],
    "gdpr": [
@@ -1579,7 +1613,7 @@
  },
  "render": {
   "id": "render",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://render.com",
   "pages": [
    {
@@ -1663,7 +1697,7 @@
  },
  "gitlab": {
   "id": "gitlab",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://about.gitlab.com",
   "pages": [
    {
@@ -1783,7 +1817,7 @@
  },
  "supabase": {
   "id": "supabase",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://supabase.com",
   "pages": [
    {
@@ -1819,6 +1853,10 @@
     "status": 200
    },
    {
+    "url": "https://supabase.com/legal/subprocessor-list/December-30-2026.pdf",
+    "status": 200
+   },
+   {
     "url": "https://supabase.com/legal/subprocessor-list/October-12-2026.pdf",
     "status": 200
    },
@@ -1827,11 +1865,7 @@
     "status": 200
    },
    {
-    "url": "https://supabase.com/legal/customer-resources/data-processing-addendum",
-    "status": 200
-   },
-   {
-    "url": "https://supabase.com/docs/guides/security",
+    "url": "https://supabase.com/legal/subprocessor-list/Turso-December-8-2026.pdf",
     "status": 200
    }
   ],
@@ -1898,7 +1932,7 @@
     },
     {
      "url": "https://supabase.com/docs/guides/security/soc-2-compliance",
-     "snippet": "ecurity testing Platform Audit Logs Compliance Compliance SOC 2 HIPAA GDPR Guides Guides Production Checklist Production security checklist Shar"
+     "snippet": "e any query string or fragment. Skip to content Docs SOC 2, HIPAA and GDPR SOC 2 compliance Copy View Ask Ask AI Sign up Open menu Projects and"
     }
    ],
    "eu_residency": [
@@ -1911,7 +1945,7 @@
  },
  "github": {
   "id": "github",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://github.com",
   "pages": [
    {
@@ -1989,7 +2023,7 @@
  },
  "railway": {
   "id": "railway",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://railway.com",
   "pages": [
    {
@@ -2081,7 +2115,7 @@
  },
  "vercel": {
   "id": "vercel",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://vercel.com",
   "pages": [
    {
@@ -2125,12 +2159,12 @@
     "status": 200
    },
    {
-    "url": "https://vercel.com/sandbox",
+    "url": "https://vercel.com/docs/security/deployment-protection",
     "status": 200
    },
    {
-    "url": "https://vercel.com/docs/security/security-dashboard",
-    "status": 200
+    "url": "https://security.vercel.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&amp;source=title",
+    "status": 403
    }
   ],
   "links": {
@@ -2172,7 +2206,7 @@
     },
     {
      "url": "https://vercel.com/docs/security",
-     "snippet": "and Compliance Report Security Dashboard Shared Responsibility Model PCI DSS iframe Integration Audit Logs Expand menu Migrating from SIEM On this"
+     "snippet": "and Compliance Report Security Dashboard Shared Responsibility Model PCI DSS iframe Integration Audit Logs Migrating from SIEM Menu Ask AI about t"
     }
    ],
    "hipaa": [
@@ -2221,7 +2255,7 @@
  },
  "netlify": {
   "id": "netlify",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.netlify.com",
   "pages": [
    {
@@ -2342,11 +2376,11 @@
    "baa": [
     {
      "url": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
-     "snippet": "equest Business Continuity Disaster Recovery Policy Access on request Business Associate Agreement (BAA) Download Architecting a HIPAA-Compliant Composable Site on Netl"
+     "snippet": "fy Access on request HIPAA Security Rule at Netlify Access on request Business Associate Agreement (BAA) Download Netlify Compliance, Security and Privacy FAQ Dec 2026"
     },
     {
      "url": "https://www.netlify.com/trust-center/",
-     "snippet": "equest Business Continuity Disaster Recovery Policy Access on request Business Associate Agreement (BAA) Download Architecting a HIPAA-Compliant Composable Site on Netl"
+     "snippet": "fy Access on request HIPAA Security Rule at Netlify Access on request Business Associate Agreement (BAA) Download Netlify Compliance, Security and Privacy FAQ Dec 2026"
     }
    ],
    "ai_no_training": [
@@ -2359,7 +2393,7 @@
  },
  "canva": {
   "id": "canva",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.canva.com",
   "pages": [
    {
@@ -2396,7 +2430,7 @@
  },
  "neon": {
   "id": "neon",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://neon.com",
   "pages": [
    {
@@ -2457,13 +2491,13 @@
    "soc2_type2": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres dev"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Skip the dashboards: let"
     }
    ],
    "soc2": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Post"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Skip the dashboa"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
@@ -2473,7 +2507,7 @@
    "iso27001": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres developers sti"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Skip the dashboards: let your agent"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
@@ -2489,17 +2523,17 @@
    "hipaa": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres developers still make these"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Skip the dashboards: let your agent debug your e"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
-     "snippet": "HIPAA Compliance - Neon Docs Skip to main content Even senior Postgres deve"
+     "snippet": "HIPAA Compliance - Neon Docs Skip to main content Skip the dashboards: let"
     }
    ],
    "gdpr": [
     {
      "url": "https://neon.com/security",
-     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Even senior Postgres developers still mak"
+     "snippet": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA Skip to main content Skip the dashboards: let your agent debug"
     },
     {
      "url": "https://neon.com/docs/security/hipaa",
@@ -2516,7 +2550,7 @@
  },
  "webflow": {
   "id": "webflow",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://webflow.com",
   "pages": [
    {
@@ -2549,7 +2583,7 @@
  },
  "sentry": {
   "id": "sentry",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://sentry.io",
   "pages": [
    {
@@ -2566,6 +2600,10 @@
    },
    {
     "url": "https://sentry.io/privacy",
+    "status": 200
+   },
+   {
+    "url": "https://sentry.io/legal/dpa",
     "status": 200
    },
    {
@@ -2589,67 +2627,63 @@
     "status": 200
    },
    {
-    "url": "https://sentry.io/legal/dpa",
-    "status": 200
-   },
-   {
-    "url": "https://sentry.io/contact/enterprise/?referrer=trust",
-    "status": 200
-   },
-   {
     "url": "https://docs.sentry.io/product/ai-in-sentry/ai-privacy-and-security",
+    "status": 200
+   },
+   {
+    "url": "https://sentry.io/astro-assets/resources/legal/Data_Privacy_Overview_-_Seer_2026_01_21.pdf",
     "status": 200
    }
   ],
   "links": {
    "subprocessors_url": "https://sentry.io/legal/subprocessors/",
    "dpa_url": "https://sentry.io/legal/dpa/",
-   "trust_url": "https://sentry.io/security/?"
+   "trust_url": "https://sentry.io/security/"
   },
   "hits": {
    "soc2_type2": [
     {
-     "url": "https://sentry.io/security/?",
+     "url": "https://sentry.io/security/",
      "snippet": "try has obtained the following compliance certifications: SOC2 Type I SOC2 Type II HIPAA Attestation ISO 27001 If you already use Sentry, you can access"
     },
     {
-     "url": "https://sentry.io/trust/?",
-     "snippet": "curity questionnaire. Yes, you can download it. Go on, then. DOWNLOAD SOC 2 Type 2 Report and ISO 27001 Certificate If you already use Sentry, you can a"
+     "url": "https://sentry.io/trust/",
+     "snippet": "urity questionnaire. Yes, you can download it. Go on, then. Read more SOC 2 Type 2 & ISO 27001 Already on Sentry? Grab them from your account, or ask us"
     }
    ],
    "soc2": [
     {
-     "url": "https://sentry.io/security/?",
+     "url": "https://sentry.io/security/",
      "snippet": "erations. This includes, but is not limited to, the SSAE 18-compliant SOC 2 certification and ISO 27001 certification. Sentry undergoes regular t"
     },
     {
-     "url": "https://sentry.io/trust/?",
-     "snippet": "curity questionnaire. Yes, you can download it. Go on, then. DOWNLOAD SOC 2 Type 2 Report and ISO 27001 Certificate If you already use Sentry, yo"
+     "url": "https://sentry.io/trust/",
+     "snippet": "urity questionnaire. Yes, you can download it. Go on, then. Read more SOC 2 Type 2 & ISO 27001 Already on Sentry? Grab them from your account, or"
     }
    ],
    "iso27001": [
     {
-     "url": "https://sentry.io/security/?",
+     "url": "https://sentry.io/security/",
      "snippet": "but is not limited to, the SSAE 18-compliant SOC 2 certification and ISO 27001 certification. Sentry undergoes regular third-party independent audit"
     },
     {
-     "url": "https://sentry.io/trust/?",
-     "snippet": "s, you can download it. Go on, then. DOWNLOAD SOC 2 Type 2 Report and ISO 27001 Certificate If you already use Sentry, you can access these via your"
+     "url": "https://sentry.io/trust/",
+     "snippet": "aire. Yes, you can download it. Go on, then. Read more SOC 2 Type 2 & ISO 27001 Already on Sentry? Grab them from your account, or ask us for a copy."
     }
    ],
    "hipaa": [
     {
-     "url": "https://sentry.io/security/?",
+     "url": "https://sentry.io/security/",
      "snippet": "sments throughout the product lifecycle per the standards outlined in HIPAA Security Rule, 45 CFR 164.308 : Before the integration of new system"
     }
    ],
    "gdpr": [
     {
-     "url": "https://sentry.io/trust/?",
+     "url": "https://sentry.io/trust/",
      "snippet": "ata matters. Explore our privacy commitments, from AI transparency to GDPR compliance and data controls. AI Privacy Principles Understand the co"
     },
     {
-     "url": "https://sentry.io/privacy/?",
+     "url": "https://sentry.io/privacy/",
      "snippet": "onal information by submitting a request at https://sentry.io/contact/gdpr/ . You can object to processing of your personal information, ask us"
     }
    ]
@@ -2657,7 +2691,7 @@
  },
  "framer": {
   "id": "framer",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.framer.com",
   "pages": [
    {
@@ -2749,7 +2783,7 @@
  },
  "kit": {
   "id": "kit",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://kit.com",
   "pages": [
    {
@@ -2781,7 +2815,7 @@
     "status": 200
    },
    {
-    "url": "https://kit.com/dpa",
+    "url": "https://replies.kit.com/privacy",
     "status": 403
    },
    {
@@ -2798,14 +2832,14 @@
    "gdpr": [
     {
      "url": "https://kit.com/privacy",
-     "snippet": "vertisers Contact us YouTube Facebook Privacy Policy Terms of Service GDPR Imprint Kit © 2026"
+     "snippet": "vertisers Contact us YouTube Facebook Privacy Policy Terms of Service GDPR Imprint Kit © 2027"
     }
    ]
   }
  },
  "buffer": {
   "id": "buffer",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://buffer.com",
   "pages": [
    {
@@ -2842,14 +2876,20 @@
    "gdpr": [
     {
      "url": "https://buffer.com/legal",
-     "snippet": "ivacy Notice 1. Personal Information Collection, Disclosure, and Sale GDPR Deletion Access / Portability Modification Data Protection Agreement"
+     "snippet": "ivacy Notice 1. Personal Information Collection, Disclosure, and Sale GDPR Deletion Access / Portability Modification Data Processing Addendum C"
+    }
+   ],
+   "ai_no_training": [
+    {
+     "url": "https://buffer.com/legal",
+     "snippet": "k, and to show which Slack user is connected in Buffer’s settings. We do not use Slack data to train AI models. The messages we send contain Buffer content, such as note"
     }
    ]
   }
  },
  "postman": {
   "id": "postman",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.postman.com",
   "pages": [
    {
@@ -2959,7 +2999,7 @@
  },
  "hubspot-marketing": {
   "id": "hubspot-marketing",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.hubspot.com",
   "pages": [
    {
@@ -3067,7 +3107,7 @@
  },
  "intercom": {
   "id": "intercom",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.intercom.com",
   "pages": [
    {
@@ -3191,7 +3231,7 @@
  },
  "pipedrive": {
   "id": "pipedrive",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.pipedrive.com",
   "pages": [
    {
@@ -3263,7 +3303,7 @@
  },
  "zendesk": {
   "id": "zendesk",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.zendesk.com",
   "pages": [
    {
@@ -3303,15 +3343,15 @@
     "status": 200
    },
    {
-    "url": "https://www.zendesk.com/company/anz-privacy",
-    "status": 200
-   },
-   {
     "url": "https://www.zendesk.com/company/data-processing-agreement",
     "status": 200
    },
    {
-    "url": "https://www.zendesk.com/service/ai/ai-trust",
+    "url": "https://www.zendesk.com/company/anz-privacy",
+    "status": 200
+   },
+   {
+    "url": "https://www.zendesk.com/company/data-processing-form",
     "status": 200
    }
   ],
@@ -3355,10 +3395,6 @@
     {
      "url": "https://www.zendesk.com/trust-center/",
      "snippet": "7017:2015 certified. The certificate is available for download here . ISO 42001 ISO 42001 is the world’s first international standard for managing ar"
-    },
-    {
-     "url": "https://www.zendesk.com/service/ai/ai-trust/",
-     "snippet": "acted. Get independent assurance Rely on third‑party validations like ISO 42001 and transparent governance controls that prove Zendesk AI is governed"
     }
    ],
    "cyber_essentials": [
@@ -3390,13 +3426,13 @@
     },
     {
      "url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
-     "snippet": "Processing Agreement CCPA Addendum PowerForm LGPD Addendum Powerform BAA Powerform Government Data Request Policy Policies Data Deletion Polic"
+     "snippet": "Processing Agreement CCPA Addendum PowerForm LGPD Addendum Powerform Business Associate Agreement Government Data Request Policy Policies Data Deletion Policy Promotio"
     }
    ],
    "gdpr": [
     {
      "url": "https://www.zendesk.com/trust-center/",
-     "snippet": "nd added mandatory notification of eligible data breaches. Unlike the GDPR, there are no concepts of data controller and data processor. https:/"
+     "snippet": "includes mandatory notification of eligible data breaches. Unlike the GDPR, it does not use the same data controller and data processor framewor"
     },
     {
      "url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
@@ -3407,7 +3443,7 @@
  },
  "mailchimp": {
   "id": "mailchimp",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://mailchimp.com",
   "pages": [
    {
@@ -3425,6 +3461,10 @@
    {
     "url": "https://mailchimp.com/privacy",
     "status": 404
+   },
+   {
+    "url": "https://mailchimp.com/resources/ai-detection",
+    "status": 200
    },
    {
     "url": "https://mailchimp.com/gdpr",
@@ -3453,10 +3493,6 @@
    {
     "url": "https://www.intuit.com/privacy/responsible-ai",
     "status": 200
-   },
-   {
-    "url": "https://accounts-help.intuit.com/app/privacy",
-    "status": 200
    }
   ],
   "links": {
@@ -3471,8 +3507,8 @@
      "snippet": "p? Product Updates Email Marketing Transactional Email How We Compare GDPR Compliance Security Status Mobile App Resources Marketing Library Fre"
     },
     {
-     "url": "https://mailchimp.com/gdpr/",
-     "snippet": "How Mailchimp is GDPR Compliant in the EU | Mailchimp Skip to main content Join Mailchimp w"
+     "url": "https://mailchimp.com/resources/ai-detection/",
+     "snippet": "p? Product Updates Email Marketing Transactional Email How We Compare GDPR Compliance Security Status Mobile App Resources Marketing Library Fre"
     }
    ],
    "eu_residency": [
@@ -3503,7 +3539,7 @@
  },
  "shopify": {
   "id": "shopify",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.shopify.com",
   "pages": [
    {
@@ -3551,7 +3587,7 @@
     "status": 200
    },
    {
-    "url": "https://www.shopify.com/security?country=us&amp;lang=en",
+    "url": "https://www.shopify.com/ar/security?country=ar&amp;lang=es",
     "status": 200
    }
   ],
@@ -3598,14 +3634,14 @@
     },
     {
      "url": "https://help.shopify.com/en/manual/privacy-and-security/privacy",
-     "snippet": "tional transfers of personal data General Data Protection Regulation (GDPR) Managing customer privacy settings US state privacy laws Erasing per"
+     "snippet": "ransfers personal data internationally in a compliant and secure way. GDPR Review whether GDPR applies to your store, and the Shopify tools that"
     }
    ]
   }
  },
  "squarespace": {
   "id": "squarespace",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.squarespace.com",
   "pages": [
    {
@@ -3689,7 +3725,7 @@
  },
  "google-workspace": {
   "id": "google-workspace",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://workspace.google.com",
   "pages": [
    {
@@ -3725,6 +3761,10 @@
     "status": 200
    },
    {
+    "url": "https://workspace.google.com/security/ai-privacy",
+    "status": 200
+   },
+   {
     "url": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub",
     "status": 200
    },
@@ -3734,10 +3774,6 @@
    },
    {
     "url": "https://policies.google.com/privacy?hl=ar",
-    "status": 200
-   },
-   {
-    "url": "https://policies.google.com/privacy?hl=da",
     "status": 200
    }
   ],
@@ -3765,8 +3801,24 @@
      "snippet": "ompliance and sovereignty requirements Meet compliance standards like HIPAA, FINRA, FedRAMP High, and DoD IL4. Keep data sovereign with regionali"
     },
     {
+     "url": "https://workspace.google.com/security/ai-privacy/",
+     "snippet": "ons , including ISO 42001, BSI C5 and FedRAMP High, and can help meet HIPAA requirements. Confidential Your data, including personal and business"
+    }
+   ],
+   "iso42001": [
+    {
+     "url": "https://workspace.google.com/security/ai-privacy/",
+     "snippet": "t Gemini has received security and privacy certifications , including ISO 42001, BSI C5 and FedRAMP High, and can help meet HIPAA requirements. Confi"
+    },
+    {
      "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
-     "snippet": "MS). Gemini has FedRAMP High authorization and can also help you meet HIPAA compliance. Where does the data used to train Google's foundational l"
+     "snippet": "ly recognized by regulatory and compliance bodies. The achievement of ISO/IEC 42001 , the world's first international standard for Artificial Intelligenc"
+    }
+   ],
+   "ai_no_training": [
+    {
+     "url": "https://workspace.google.com/security/ai-privacy/",
+     "snippet": "and other generative AI assistants in an authoritative manner. Google does not use customers’ Workspace data to train or improve the underlying generative AI and large language models (LL"
     }
    ],
    "iso27001": [
@@ -3775,16 +3827,10 @@
      "snippet": "nized regulatory and compliance bodies, such as SOC 1/2/3, ISO 9001 , ISO/IEC 27001 , 27701 , 27017 , 27018 , and 42001 - the world's first international"
     }
    ],
-   "iso42001": [
-    {
-     "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
-     "snippet": "ly recognized by regulatory and compliance bodies. The achievement of ISO/IEC 42001 , the world's first international standard for Artificial Intelligenc"
-    }
-   ],
    "baa": [
     {
      "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
-     "snippet": "port ISO, SOC, or FedRAMP compliance and is not covered by the Google Business Associate Agreement (BAA) for HIPAA compliance. We plan to work toward these compliance c"
+     "snippet": "ce apps support HIPAA compliance or are covered by a Google Workspace Business Associate Agreement (BAA). For details, go to Terms of service, security, and compliance"
     }
    ],
    "gdpr": [
@@ -3797,7 +3843,7 @@
  },
  "wix": {
   "id": "wix",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.wix.com",
   "pages": [
    {
@@ -3814,7 +3860,7 @@
    },
    {
     "url": "https://www.wix.com/privacy",
-    "status": 404
+    "status": 200
    },
    {
     "url": "https://www.wix.com/website-security",
@@ -3841,11 +3887,11 @@
     "status": 200
    },
    {
-    "url": "https://support.wix.com/en/article/your-site-and-data-privacy-regulations",
+    "url": "https://support.wix.com/en/article/privacy-permanently-deleting-your-wix-account-2888065",
     "status": 200
    },
    {
-    "url": "https://www.wix.com/manage/privacy",
+    "url": "https://support.wix.com/en/article/privacy-retrieving-your-wix-account-data",
     "status": 200
    }
   ],
@@ -3913,7 +3959,7 @@
  },
  "xero": {
   "id": "xero",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.xero.com",
   "pages": [
    {
@@ -3926,11 +3972,11 @@
    },
    {
     "url": "https://www.xero.com/trust",
-    "status": 404
+    "status": 0
    },
    {
     "url": "https://www.xero.com/legal/subprocessors",
-    "status": 404
+    "status": 0
    },
    {
     "url": "https://www.xero.com/privacy",
@@ -4011,7 +4057,7 @@
  },
  "1password": {
   "id": "1password",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://1password.com",
   "pages": [
    {
@@ -4117,7 +4163,7 @@
  },
  "make": {
   "id": "make",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.make.com",
   "pages": [
    {
@@ -4143,6 +4189,10 @@
    {
     "url": "https://www.make.com/enterprise-security.pdf",
     "status": 403
+   },
+   {
+    "url": "https://f.make.com/manage-data",
+    "status": 200
    }
   ],
   "links": {
@@ -4179,7 +4229,7 @@
  },
  "dropbox": {
   "id": "dropbox",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.dropbox.com",
   "pages": [
    {
@@ -4257,6 +4307,12 @@
      "snippet": "GDPR Compliance - Dropbox Skip to main content Products Dropbox Store, sha"
     }
    ],
+   "eu_residency": [
+    {
+     "url": "https://help.dropbox.com/security/general-data-protection-regulation",
+     "snippet": "days ago 18430 16 Is there a way to know if our data is stored in an EU data center/server? Posted by: David371 1556 days ago 3232 1 question about deplo"
+    }
+   ],
    "soc2": [
     {
      "url": "https://trust.dropbox.com/?itemUid=aec41c33-0f3a-4030-ac59-49adfd4a975b&source=click",
@@ -4291,7 +4347,7 @@
  },
  "figma": {
   "id": "figma",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.figma.com",
   "pages": [
    {
@@ -4331,15 +4387,15 @@
     "status": 200
    },
    {
-    "url": "https://www.figma.com/legal/dpa/september-15-2025",
-    "status": 200
-   },
-   {
     "url": "https://www.figma.com/legal/privacy-policies",
     "status": 200
    },
    {
     "url": "https://static.figma.com/uploads/2ddcdb892cd3482b4ed1d1f200c518729af5bc19.pdf",
+    "status": 200
+   },
+   {
+    "url": "https://www.figma.com/legal/privacy",
     "status": 200
    }
   ],
@@ -4402,20 +4458,14 @@
    "ai_no_training": [
     {
      "url": "https://www.figma.com/legal/privacy/",
-     "snippet": "bled functionality (“ AI services ”) are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor wil"
-    }
-   ],
-   "pci_dss": [
-    {
-     "url": "https://compliance.figma.com/",
-     "snippet": "Weave Disaster Recovery Test Figma TISAX Assessment Certificate Figma PCI DSS - AOC-SAQ-A Figma ISO IEC 42001:2023 Certificate Figma Information Se"
+     "snippet": "nabled functionality (“AI services”) are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor wil"
     }
    ]
   }
  },
  "zapier": {
   "id": "zapier",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://zapier.com",
   "pages": [
    {
@@ -4508,12 +4558,18 @@
      "url": "https://zapier.com/security-compliance",
      "snippet": "t Trust Center Contact Sales SOC 2 (Type II) & SOC 3 Annually audited GDPR & CCPA Full compliance Enterprise SSO SAML 2.0 + SCIM Observability L"
     }
+   ],
+   "ai_opt_out": [
+    {
+     "url": "https://zapier.com/security-compliance",
+     "snippet": "n AI models? Enterprise customers are automatically opted out of data training, and customers on other plans can opt out by filling out a form . How does Zapier secure MCP connections? Zapie"
+    }
    ]
   }
  },
  "chatgpt": {
   "id": "chatgpt",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://openai.com",
   "pages": [
    {
@@ -4663,7 +4719,7 @@
  },
  "claude": {
   "id": "claude",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.anthropic.com",
   "pages": [
    {
@@ -4757,7 +4813,7 @@
  },
  "sage-accounting": {
   "id": "sage-accounting",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.sage.com",
   "pages": [
    {
@@ -4798,7 +4854,7 @@
  },
  "cursor": {
   "id": "cursor",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://cursor.com",
   "pages": [
    {
@@ -4873,7 +4929,7 @@
     },
     {
      "url": "https://cursor.com/privacy",
-     "snippet": "e Security Connect X ↗ LinkedIn ↗ YouTube ↗ © 2026 Anysphere, Inc. 🛡 SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified 🌐 English ↓ English ✓ 简体中文"
+     "snippet": "e Security Connect X ↗ LinkedIn ↗ YouTube ↗ © 2027 Anysphere, Inc. 🛡 SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified 🌐 English ↓ English ✓ 简体中文"
     }
    ],
    "iso27001": [
@@ -4883,7 +4939,7 @@
     },
     {
      "url": "https://cursor.com/privacy",
-     "snippet": "ty Connect X ↗ LinkedIn ↗ YouTube ↗ © 2026 Anysphere, Inc. 🛡 SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified 🌐 English ↓ English ✓ 简体中文 日本語 繁體中文 Es"
+     "snippet": "ty Connect X ↗ LinkedIn ↗ YouTube ↗ © 2027 Anysphere, Inc. 🛡 SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified 🌐 English ↓ English ✓ 简体中文 日本語 繁體中文 Es"
     }
    ],
    "iso42001": [
@@ -4893,7 +4949,7 @@
     },
     {
      "url": "https://cursor.com/privacy",
-     "snippet": "X ↗ LinkedIn ↗ YouTube ↗ © 2026 Anysphere, Inc. 🛡 SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified 🌐 English ↓ English ✓ 简体中文 日本語 繁體中文 Español Franç"
+     "snippet": "X ↗ LinkedIn ↗ YouTube ↗ © 2027 Anysphere, Inc. 🛡 SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified 🌐 English ↓ English ✓ 简体中文 日本語 繁體中文 Español Franç"
     }
    ],
    "ai_no_training": [
@@ -4909,28 +4965,28 @@
    "hipaa": [
     {
      "url": "https://docs.grok.com/build/agents-window/enterprise/security-hardening",
-     "snippet": "rations Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and"
+     "snippet": "tions Cyber safeguards Compliance and monitoring OpenTelemetry export HIPAA BAA Security hardening Regions and model availability Compliance docu"
     },
     {
      "url": "https://docs.grok.com/build/agents-window/enterprise",
-     "snippet": "rations Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and"
+     "snippet": "acy hardening : one checklist of controls, each linked to its setting HIPAA BAA Enterprise : request a business associate agreement Cyber safegua"
     }
    ],
    "baa": [
     {
      "url": "https://docs.grok.com/build/agents-window/enterprise/security-hardening",
-     "snippet": "s Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and priv"
+     "snippet": "Cyber safeguards Compliance and monitoring OpenTelemetry export HIPAA BAA Security hardening Regions and model availability Compliance document"
     },
     {
      "url": "https://docs.grok.com/build/agents-window/enterprise",
-     "snippet": "s Cyber safeguards Compliance & monitoring OpenTelemetry export HIPAA BAA Deployment patterns Service accounts Billing groups Security and priv"
+     "snippet": "rdening : one checklist of controls, each linked to its setting HIPAA BAA Enterprise : request a business associate agreement Cyber safeguards"
     }
    ]
   }
  },
  "quickbooks-uk": {
   "id": "quickbooks-uk",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://quickbooks.intuit.com",
   "pages": [
    {
@@ -4971,7 +5027,7 @@
  },
  "elevenlabs": {
   "id": "elevenlabs",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://elevenlabs.io",
   "pages": [
    {
@@ -5015,11 +5071,11 @@
     "status": 200
    },
    {
-    "url": "https://elevenlabs.io/docs/help-center/legal/us-state-privacy-laws",
+    "url": "https://elevenlabs.io/privacy-policy/brazil",
     "status": 200
    },
    {
-    "url": "https://elevenlabs.io/docs/nl/help-center/legal/us-state-privacy-laws",
+    "url": "https://elevenlabs.io/privacy-policy/eea-uk-switzerland",
     "status": 200
    }
   ],
@@ -5029,17 +5085,23 @@
    "trust_url": null
   },
   "hits": {
+   "ai_no_training": [
+    {
+     "url": "https://elevenlabs.io/privacy-policy",
+     "snippet": "Tube API Services to provide the features you have authorized, and we do not use it to train generalized AI models or for any other undisclosed purpose. You can r"
+    }
+   ],
    "ai_opt_out": [
     {
      "url": "https://elevenlabs.io/privacy-policy",
-     "snippet": "rtability) . To object to some uses of your information. For example: Opt out of training: You can opt out of our use of your personal information at any ti"
+     "snippet": "rtability) . To object to some uses of your information. For example: Opt out of training: If you are an ElevenLabs user, you can opt out of our use of your"
     }
    ]
   }
  },
  "github-copilot": {
   "id": "github-copilot",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://github.com",
   "pages": [
    {
@@ -5123,7 +5185,7 @@
  },
  "freeagent": {
   "id": "freeagent",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.freeagent.com",
   "pages": [
    {
@@ -5207,7 +5269,7 @@
  },
  "dext": {
   "id": "dext",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://dext.com",
   "pages": [
    {
@@ -5299,7 +5361,7 @@
  },
  "tide": {
   "id": "tide",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.tide.co",
   "pages": [
    {
@@ -5353,7 +5415,7 @@
  },
  "gocardless": {
   "id": "gocardless",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://gocardless.com",
   "pages": [
    {
@@ -5393,15 +5455,15 @@
     "status": 200
    },
    {
-    "url": "https://gocardless.com/legal/recruitment-privacy-notice",
+    "url": "https://gocardless.com/privacy/payers",
     "status": 200
    },
    {
-    "url": "https://gocardless.com/privacy/en-gdpr",
+    "url": "https://gocardless.com/privacy/merchants",
     "status": 200
    },
    {
-    "url": "https://www.gocardless.com/blog/gdpr",
+    "url": "https://gocardless.com/privacy/account-holders",
     "status": 200
    }
   ],
@@ -5435,7 +5497,7 @@
  },
  "breathe-hr": {
   "id": "breathe-hr",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.breathehr.com",
   "pages": [
    {
@@ -5535,7 +5597,7 @@
  },
  "brighthr": {
   "id": "brighthr",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.brighthr.com",
   "pages": [
    {
@@ -5621,7 +5683,7 @@
  },
  "charliehr": {
   "id": "charliehr",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.charliehr.com",
   "pages": [
    {
@@ -5697,7 +5759,7 @@
  },
  "rotacloud": {
   "id": "rotacloud",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://rotacloud.com",
   "pages": [
    {
@@ -5731,16 +5793,12 @@
    {
     "url": "https://rotacloud.com/gdpr",
     "status": 200
-   },
-   {
-    "url": "https://rotacloud.com/customer-stories/bn1-security",
-    "status": 200
    }
   ],
   "links": {
    "subprocessors_url": null,
    "dpa_url": null,
-   "trust_url": "https://rotacloud.com/security-services/"
+   "trust_url": "https://rotacloud.com/security-services"
   },
   "hits": {
    "gdpr": [
@@ -5749,15 +5807,15 @@
      "snippet": "the privacy rights of individuals as required by Article 46 of the UK GDPR. Such data can be moved with the data subject&#x27;s consent. Please"
     },
     {
-     "url": "https://rotacloud.com/security-services/",
-     "snippet": "— just on doing a rota. Derek Laird Next Level Security Services Ltd GDPR compliant We’re fully GDPR compliant, so you can relax knowing that,"
+     "url": "https://rotacloud.com/security-services",
+     "snippet": "— just on doing a rota.” Derek Laird Next Level Security Services Ltd GDPR compliant We’re fully GDPR compliant, so you can relax knowing that,"
     }
    ]
   }
  },
  "deputy": {
   "id": "deputy",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.deputy.com",
   "pages": [
    {
@@ -5859,7 +5917,7 @@
  },
  "synthesia": {
   "id": "synthesia",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.synthesia.io",
   "pages": [
    {
@@ -5963,7 +6021,7 @@
  },
  "pleo": {
   "id": "pleo",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.pleo.io",
   "pages": [
    {
@@ -6012,7 +6070,7 @@
  },
  "capsule-crm": {
   "id": "capsule-crm",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://capsulecrm.com",
   "pages": [
    {
@@ -6102,23 +6160,33 @@
      "snippet": "y reported incidents, here. How is my data handled by AI features? We never use your data to train AI models - what you put into Capsule remains your data, always. Anyt"
     }
    ],
-   "eu_residency": [
+   "soc2_type2": [
     {
      "url": "https://capsulecrm.com/dpa/subprocessors/",
-     "snippet": "ogs USA DPF Encryption of data in transit and at rest. Encryption key stored in the EU. DPA Security AWS Compliance contact 410 Terry Avenue North, Seattle,"
+     "snippet": "yption in transit and at rest. Customer data kept separate by tenant. SOC 2 Type II and an annual pen test. AI providers don&#x27;t keep prompts or outpu"
     }
    ],
    "soc2": [
     {
+     "url": "https://capsulecrm.com/dpa/subprocessors/",
+     "snippet": "yption in transit and at rest. Customer data kept separate by tenant. SOC 2 Type II and an annual pen test. AI providers don&#x27;t keep prompts"
+    },
+    {
      "url": "https://capsulecrm.com/dpa/schedule-2/",
      "snippet": "party data centres that maintain current ISO 27001 certifications and SOC 2 Attestation Reports. The Processor will not utilise third party data"
+    }
+   ],
+   "eu_residency": [
+    {
+     "url": "https://capsulecrm.com/dpa/subprocessors/",
+     "snippet": "ogs USA DPF Encryption of data in transit and at rest. Encryption key stored in the EU. DPA Security AWS Compliance contact 410 Terry Avenue North, Seattle,"
     }
    ]
   }
  },
  "zoho-crm": {
   "id": "zoho-crm",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.zoho.com",
   "pages": [
    {
@@ -6183,7 +6251,7 @@
     },
     {
      "url": "https://www.zoho.com/compliance.html",
-     "snippet": "ventory, Zoho Billing, Zoho Expense, Zoho Checkout and Zoho Commerce. GDPR GDPR is a pan-European regulation that requires businesses to protect"
+     "snippet": "Zoho Expense, Zoho Checkout, Zoho Commerce, Zoho Spend and Zoho ERP. GDPR GDPR is a pan-European regulation that requires businesses to protect"
     }
    ],
    "soc2_type2": [
@@ -6219,7 +6287,7 @@
    "cyber_essentials": [
     {
      "url": "https://www.zoho.com/compliance.html",
-     "snippet": "thorities. Applicable to - Zoho Books, Zoho Invoice and Zoho Expense. Cyber Essentials Plus Valid Upto : 21-09-2027 Cyber Essentials Plus is a UK government"
+     "snippet": "thorities. Applicable to - Zoho Books, Zoho Invoice and Zoho Expense. Cyber Essentials Plus Valid Upto : 22-12-2027 Cyber Essentials Plus is a UK government"
     }
    ],
    "hipaa": [
@@ -6231,11 +6299,17 @@
    "eu_residency": [
     {
      "url": "https://www.zoho.com/compliance.html",
-     "snippet": "the organisation and its networks. Applicable to - Zoho UK office and EU Datacenters (EU1 Datacenter - Amsterdam, Netherlands; and EU2 Datacenter - Dublin"
+     "snippet": "in the organisation and its networks. Applicable to - Zoho UK office, EU Datacenters (EU1 Datacenter - Amsterdam, Netherlands; and EU2 Datacenter - Dublin"
     },
     {
      "url": "https://www.zoho.com/security-faq.html",
      "snippet": "s) DC. 2. If the URL is in the format of *.zoho.eu, then your data is stored in the EU(European) DC. 3. If the URL is in the format of *.zoho.in, then your"
+    }
+   ],
+   "uk_residency": [
+    {
+     "url": "https://www.zoho.com/compliance.html",
+     "snippet": "r - Amsterdam, Netherlands; and EU2 Datacenter - Dublin, Ireland) and UK Datacenters ( UK1 Datacenter - London, United Kingdom and UK3 Datacenter - Manche"
     }
    ],
    "pci_dss": [
@@ -6248,7 +6322,7 @@
  },
  "help-scout": {
   "id": "help-scout",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.helpscout.com",
   "pages": [
    {
@@ -6332,7 +6406,7 @@
  },
  "freshdesk": {
   "id": "freshdesk",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.freshworks.com",
   "pages": [
    {
@@ -6404,7 +6478,7 @@
  },
  "brevo": {
   "id": "brevo",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.brevo.com",
   "pages": [
    {
@@ -6460,7 +6534,7 @@
  },
  "klaviyo": {
   "id": "klaviyo",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.klaviyo.com",
   "pages": [
    {
@@ -6572,7 +6646,7 @@
  },
  "salesforce": {
   "id": "salesforce",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.salesforce.com",
   "pages": [
    {
@@ -6593,7 +6667,7 @@
    },
    {
     "url": "https://www.salesforce.com/security",
-    "status": 200
+    "status": 404
    },
    {
     "url": "https://www.salesforce.com/trust",
@@ -6632,10 +6706,6 @@
   "hits": {
    "gdpr": [
     {
-     "url": "https://security.salesforce.com/",
-     "snippet": "nce Responsible Disclosure Policy General Data Protection Regulation (GDPR) Security Research Contributors &laquo; Back Change Region English Po"
-    },
-    {
      "url": "https://www.salesforce.com/company/legal/privacy/?bc=OTH",
      "snippet": "sfer of Personal Data as approved by the European Commission (Art. 46 GDPR) or other applicable regulators or legislators. Where required by app"
     }
@@ -6644,7 +6714,7 @@
  },
  "later": {
   "id": "later",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://later.com",
   "pages": [
    {
@@ -6681,7 +6751,7 @@
  },
  "semrush": {
   "id": "semrush",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.semrush.com",
   "pages": [
    {
@@ -6733,7 +6803,7 @@
  },
  "activecampaign": {
   "id": "activecampaign",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.activecampaign.com",
   "pages": [
    {
@@ -6757,6 +6827,10 @@
     "status": 200
    },
    {
+    "url": "https://trust.activecampaign.com",
+    "status": 200
+   },
+   {
     "url": "https://www.activecampaign.com/br/security",
     "status": 200
    },
@@ -6775,6 +6849,10 @@
    {
     "url": "https://www.activecampaign.com/es/security",
     "status": 200
+   },
+   {
+    "url": "https://www.activecampaign.com/legal/dpf",
+    "status": 200
    }
   ],
   "links": {
@@ -6789,8 +6867,8 @@
      "snippet": "e ever triggered Compliant ActiveCampaign is heavily focused on GDPR, SOC 2, and HIPAA compliance. We constantly improve our security to go above"
     },
     {
-     "url": "https://www.activecampaign.com/br/security",
-     "snippet": "dade A ActiveCampaign é totalmente focada na conformidade com a RGPD, SOC 2 e HIPAA. Aperfeiçoamos constantemente nossa segurança para ir além no"
+     "url": "https://trust.activecampaign.com/",
+     "snippet": "Filter by Product Overview Resources Controls FAQ Updates Compliance SOC 2 Type 2 GDPR CCPA COMPLIANT CCPA HIPAA G Google CASA Tier 2 Resources"
     }
    ],
    "hipaa": [
@@ -6799,8 +6877,8 @@
      "snippet": "gered Compliant ActiveCampaign is heavily focused on GDPR, SOC 2, and HIPAA compliance. We constantly improve our security to go above and beyond"
     },
     {
-     "url": "https://www.activecampaign.com/br/security",
-     "snippet": "ctiveCampaign é totalmente focada na conformidade com a RGPD, SOC 2 e HIPAA. Aperfeiçoamos constantemente nossa segurança para ir além nos padrõe"
+     "url": "https://trust.activecampaign.com/",
+     "snippet": "Controls FAQ Updates Compliance SOC 2 Type 2 GDPR CCPA COMPLIANT CCPA HIPAA G Google CASA Tier 2 Resources View all SOC 2 ActiveCampaign SOC 2 Ty"
     }
    ],
    "gdpr": [
@@ -6812,12 +6890,24 @@
      "url": "https://www.activecampaign.com/legal/privacy-policy",
      "snippet": "Article 27 of the General Data Protection Regulation (EU) 2016/679 (“ GDPR ”) and the GDPR as incorporated into UK law (“ UK GDPR ”) respectivel"
     }
+   ],
+   "soc2_type2": [
+    {
+     "url": "https://trust.activecampaign.com/",
+     "snippet": "Filter by Product Overview Resources Controls FAQ Updates Compliance SOC 2 Type 2 GDPR CCPA COMPLIANT CCPA HIPAA G Google CASA Tier 2 Resources View al"
+    }
+   ],
+   "baa": [
+    {
+     "url": "https://trust.activecampaign.com/",
+     "snippet": "ty Wireless Security FAQ View all Is ActiveCampaign willing to sign a BAA? ActiveCampaign offers customers on the Enterprise plan the ability t"
+    }
    ]
   }
  },
  "ahrefs": {
   "id": "ahrefs",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://ahrefs.com",
   "pages": [
    {
@@ -6885,7 +6975,7 @@
  },
  "hootsuite": {
   "id": "hootsuite",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.hootsuite.com",
   "pages": [
    {
@@ -6981,7 +7071,7 @@
  },
  "sprout-social": {
   "id": "sprout-social",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://sproutsocial.com",
   "pages": [
    {
@@ -7105,7 +7195,7 @@
  },
  "microsoft-365-business": {
   "id": "microsoft-365-business",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.microsoft.com",
   "pages": [
    {
@@ -7199,7 +7289,7 @@
    ],
    "gdpr": [
     {
-     "url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-what-is-data-residency?view=o365-worldwide",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-what-is-data-residency?view=o365-worldwide",
      "snippet": "to be stored within specific geographic boundaries. Examples include GDPR in the European Union, data localization laws in certain countries or"
     },
     {
@@ -7223,7 +7313,7 @@
  },
  "typeform": {
   "id": "typeform",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.typeform.com",
   "pages": [
    {
@@ -7260,7 +7350,7 @@
  },
  "mailerlite": {
   "id": "mailerlite",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.mailerlite.com",
   "pages": [
    {
@@ -7305,7 +7395,7 @@
  },
  "pandadoc": {
   "id": "pandadoc",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.pandadoc.com",
   "pages": [
    {
@@ -7318,31 +7408,122 @@
    },
    {
     "url": "https://www.pandadoc.com/security/",
-    "status": 429
+    "status": 200
    },
    {
     "url": "https://www.pandadoc.com/trust",
-    "status": 429
+    "status": 200
    },
    {
     "url": "https://www.pandadoc.com/legal/subprocessors",
-    "status": 429
+    "status": 200
    },
    {
     "url": "https://www.pandadoc.com/privacy",
-    "status": 429
+    "status": 200
+   },
+   {
+    "url": "https://www.pandadoc.com/privacy-notice",
+    "status": 200
+   },
+   {
+    "url": "https://www.pandadoc.com/legal/privacy-notice",
+    "status": 200
+   },
+   {
+    "url": "https://www.pandadoc.com/getdemo/?ss=page_security_hero-media&amp;lng=en-US",
+    "status": 200
+   },
+   {
+    "url": "https://www.pandadoc.com/security/compliance",
+    "status": 200
+   },
+   {
+    "url": "https://www.pandadoc.com/legal/security-practices",
+    "status": 200
+   },
+   {
+    "url": "https://www.pandadoc.com/security/responsible-vulnerability-disclosure",
+    "status": 200
    }
   ],
   "links": {
-   "subprocessors_url": null,
+   "subprocessors_url": "https://www.pandadoc.com/legal/subprocessors/",
    "dpa_url": null,
-   "trust_url": null
+   "trust_url": "https://www.pandadoc.com/security/"
   },
-  "hits": {}
+  "hits": {
+   "soc2_type2": [
+    {
+     "url": "https://www.pandadoc.com/security/",
+     "snippet": "hest standard, and PandaDoc provides QES-level signatures. Learn more SOC 2 Type II PandaDoc is SOC 2 Type II compliant. We can provide our latest SSAE 1"
+    },
+    {
+     "url": "https://www.pandadoc.com/legal/subprocessors/",
+     "snippet": "e of Business Conduct & Ethics Developer Agreement Beta Terms Request SOC2 Type 2 Report Certificate of Insurance Site Terms Terms of Service Security"
+    }
+   ],
+   "soc2": [
+    {
+     "url": "https://www.pandadoc.com/security/",
+     "snippet": "hest standard, and PandaDoc provides QES-level signatures. Learn more SOC 2 Type II PandaDoc is SOC 2 Type II compliant. We can provide our lates"
+    },
+    {
+     "url": "https://www.pandadoc.com/legal/subprocessors/",
+     "snippet": "e of Business Conduct & Ethics Developer Agreement Beta Terms Request SOC2 Type 2 Report Certificate of Insurance Site Terms Terms of Service Se"
+    }
+   ],
+   "pci_dss": [
+    {
+     "url": "https://www.pandadoc.com/security/",
+     "snippet": "CFR Part 99) as to protect the privacy of student education records. PCI-DSS PandaDoc integrates with PCI-DSS compliant payment processors to offe"
+    },
+    {
+     "url": "https://www.pandadoc.com/security/compliance/",
+     "snippet": "geographies and verticals, including ISO 27001, FedRAMP, DoD CSM, and PCI DSS. Additionally, AWS has assurance programs that provide templates and"
+    }
+   ],
+   "hipaa": [
+    {
+     "url": "https://www.pandadoc.com/security/",
+     "snippet": "Security & Compliance Signature certificate Two-factor authentication HIPAA compliance View more API Pricing Request a demo Start a trial Contact"
+    },
+    {
+     "url": "https://www.pandadoc.com/legal/subprocessors/",
+     "snippet": "Security & Compliance Signature certificate Two-factor authentication HIPAA compliance View more API Pricing Request a demo Start a trial Contact"
+    }
+   ],
+   "gdpr": [
+    {
+     "url": "https://www.pandadoc.com/security/",
+     "snippet": "s Our e-Signature software is compliant with E-SIGN, UETA, HIPAA, and GDPR. It’s also backed by enterprise-grade security, so you can sign with"
+    },
+    {
+     "url": "https://www.pandadoc.com/legal/subprocessors/",
+     "snippet": "GDPR - PandaDoc Subprocessors PandaDoc uses cookies and tracking technolog"
+    }
+   ],
+   "eu_residency": [
+    {
+     "url": "https://www.pandadoc.com/security/",
+     "snippet": "to offer payment processing via credit cards within the application. Data residency in US or EU Choose where your data gets stored and processed. PandaDoc provides t"
+    }
+   ],
+   "iso27001": [
+    {
+     "url": "https://www.pandadoc.com/security/compliance/",
+     "snippet": "from accreditation bodies across geographies and verticals, including ISO 27001, FedRAMP, DoD CSM, and PCI DSS. Additionally, AWS has assurance progr"
+    },
+    {
+     "url": "https://www.pandadoc.com/legal/security-practices/",
+     "snippet": "dustry standard physical security precautions in place and conform to ISO 27001 or equivalent certification standards. Without limiting the foregoing"
+    }
+   ]
+  }
  },
  "adobe-creative-cloud": {
   "id": "adobe-creative-cloud",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.adobe.com",
   "pages": [
    {
@@ -7375,7 +7556,7 @@
  },
  "otter": {
   "id": "otter",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://otter.ai",
   "pages": [
    {
@@ -7459,7 +7640,7 @@
  },
  "docusign": {
   "id": "docusign",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.docusign.com",
   "pages": [
    {
@@ -7557,7 +7738,7 @@
  },
  "surveymonkey": {
   "id": "surveymonkey",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.surveymonkey.com",
   "pages": [
    {
@@ -7691,7 +7872,7 @@
  },
  "smartsheet": {
   "id": "smartsheet",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.smartsheet.com",
   "pages": [
    {
@@ -7700,7 +7881,7 @@
    },
    {
     "url": "https://www.smartsheet.com/trust",
-    "status": 200
+    "status": 406
    },
    {
     "url": "https://www.smartsheet.com/legal/subprocessors",
@@ -7712,7 +7893,7 @@
    },
    {
     "url": "https://www.smartsheet.com/content-center/inside-smartsheet/executive-center/responsible-ai-isnt-a-policy-problem",
-    "status": 200
+    "status": 406
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy",
@@ -7724,23 +7905,23 @@
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-general",
-    "status": 200
+    "status": 406
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-general-table",
-    "status": 200
+    "status": 406
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-services",
-    "status": 200
+    "status": 406
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-services-table",
-    "status": 200
+    "status": 406
    },
    {
     "url": "https://www.smartsheet.com/legal/privacy-US",
-    "status": 200
+    "status": 406
    }
   ],
   "links": {
@@ -7753,10 +7934,6 @@
     {
      "url": "https://www.smartsheet.com/legal/security",
      "snippet": "revious measurement period ended; (b) be performed according to AICPA SOC2 standards or such other alternative standards that are substantially"
-    },
-    {
-     "url": "https://www.smartsheet.com/trust",
-     "snippet": "eet adheres to leading security and compliance frameworks , including SOC 2, ISO 27001, ISO 27701, and FedRAMP. We are also ISO 42001 certified,"
     }
    ],
    "baa": [
@@ -7765,32 +7942,8 @@
      "snippet": "e Cookie Notice Glossary Data Processing Addendum Transfer Mechanisms Business Associate Agreement Subprocessors Privacy FAQs Other Agreements Mobile End-User License A"
     },
     {
-     "url": "https://www.smartsheet.com/trust",
-     "snippet": "certain types of Protected Health Information (PHI) after executing a Business Associate Agreement (BAA) with Smartsheet. Is your data used to train third-party foundat"
-    }
-   ],
-   "iso27001": [
-    {
-     "url": "https://www.smartsheet.com/trust",
-     "snippet": "eres to leading security and compliance frameworks , including SOC 2, ISO 27001, ISO 27701, and FedRAMP. We are also ISO 42001 certified, the interna"
-    }
-   ],
-   "iso42001": [
-    {
-     "url": "https://www.smartsheet.com/trust",
-     "snippet": "rks , including SOC 2, ISO 27001, ISO 27701, and FedRAMP. We are also ISO 42001 certified, the international standard for AI management systems, demo"
-    }
-   ],
-   "gdpr": [
-    {
-     "url": "https://www.smartsheet.com/trust",
-     "snippet": "Smartsheet is built around international privacy standards including GDPR and CCPA, so you stay in control of how your data is handled. Data Re"
-    }
-   ],
-   "eu_residency": [
-    {
-     "url": "https://www.smartsheet.com/trust",
-     "snippet": "ent: AWS GovCloud West region (Oregon) Smartsheet EU environment: AWS EU regions (Germany/Ireland) Smartsheet AU environment How does Smartsheet ensu"
+     "url": "https://www.smartsheet.com/legal/subprocessors",
+     "snippet": "e Cookie Notice Glossary Data Processing Addendum Transfer Mechanisms Business Associate Agreement Subprocessors Privacy FAQs Other Agreements Mobile End-User License A"
     }
    ],
    "pci_dss": [
@@ -7803,7 +7956,7 @@
  },
  "descript": {
   "id": "descript",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.descript.com",
   "pages": [
    {
@@ -7859,7 +8012,7 @@
  },
  "grammarly": {
   "id": "grammarly",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.grammarly.com",
   "pages": [
    {
@@ -7977,7 +8130,7 @@
  },
  "box": {
   "id": "box",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.box.com",
   "pages": [
    {
@@ -8032,13 +8185,50 @@
   "links": {
    "subprocessors_url": null,
    "dpa_url": null,
-   "trust_url": null
+   "trust_url": "https://trust.box.com/"
   },
-  "hits": {}
+  "hits": {
+   "soc2_type2": [
+    {
+     "url": "https://trust.box.com/",
+     "snippet": "O 27001 ISO 27017 ISO 27018 ISO 27701 SOC 1 Type II ISAE 3402 Type II SOC 2 Type II SOC 3 C5 FedRAMP Class D GovRAMP HDS HIPAA ISMAP PCI:DSS TX-RAMP CSA"
+    }
+   ],
+   "soc2": [
+    {
+     "url": "https://trust.box.com/",
+     "snippet": "O 27001 ISO 27017 ISO 27018 ISO 27701 SOC 1 Type II ISAE 3402 Type II SOC 2 Type II SOC 3 C5 FedRAMP Class D GovRAMP HDS HIPAA ISMAP PCI:DSS TX-R"
+    }
+   ],
+   "iso27001": [
+    {
+     "url": "https://trust.box.com/",
+     "snippet": "ocessors Page Box Privacy Notice Certifications and Self Attestations ISO 27001 ISO 27017 ISO 27018 ISO 27701 SOC 1 Type II ISAE 3402 Type II SOC 2 T"
+    }
+   ],
+   "cyber_essentials": [
+    {
+     "url": "https://trust.box.com/",
+     "snippet": "3 C5 FedRAMP Class D GovRAMP HDS HIPAA ISMAP PCI:DSS TX-RAMP CSA SIG Cyber Essentials CMMC Level 2 GDPR NIST NIST 800-171 TPN VPAT Getting Started 👋 Welco"
+    }
+   ],
+   "hipaa": [
+    {
+     "url": "https://trust.box.com/",
+     "snippet": "ISAE 3402 Type II SOC 2 Type II SOC 3 C5 FedRAMP Class D GovRAMP HDS HIPAA ISMAP PCI:DSS TX-RAMP CSA SIG Cyber Essentials CMMC Level 2 GDPR NIST"
+    }
+   ],
+   "gdpr": [
+    {
+     "url": "https://trust.box.com/",
+     "snippet": "HDS HIPAA ISMAP PCI:DSS TX-RAMP CSA SIG Cyber Essentials CMMC Level 2 GDPR NIST NIST 800-171 TPN VPAT Getting Started 👋 Welcome to the Box Trus"
+    }
+   ]
+  }
  },
  "jotform": {
   "id": "jotform",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.jotform.com",
   "pages": [
    {
@@ -8186,7 +8376,7 @@
  },
  "basecamp": {
   "id": "basecamp",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://basecamp.com",
   "pages": [
    {
@@ -8336,7 +8526,7 @@
  },
  "bitwarden": {
   "id": "bitwarden",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://bitwarden.com",
   "pages": [
    {
@@ -8444,7 +8634,7 @@
  },
  "hotjar": {
   "id": "hotjar",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.hotjar.com",
   "pages": [
    {
@@ -8512,7 +8702,7 @@
  },
  "posthog": {
   "id": "posthog",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://posthog.com",
   "pages": [
    {
@@ -8609,17 +8799,17 @@
    "baa": [
     {
      "url": "https://posthog.com/privacy",
-     "snippet": "elog Company handbook Store Careers Trash Terms Privacy DPA generator BAA generator Subprocessors Privacy policy, PostHog style The internet ha"
+     "snippet": "y handbook Newsletter Careers Store Trash Terms Privacy DPA generator BAA generator Subprocessors Privacy policy, PostHog style The internet ha"
     },
     {
      "url": "https://posthog.com/dpa",
-     "snippet": "elog Company handbook Store Careers Trash Terms Privacy DPA generator BAA generator Subprocessors DPA? Try DP YAY ! Welcome to PostHog&#x27;s D"
+     "snippet": "y handbook Newsletter Careers Store Trash Terms Privacy DPA generator BAA generator Subprocessors DPA? Try DP YAY ! Welcome to PostHog&#x27;s D"
     }
    ],
    "hipaa": [
     {
      "url": "https://posthog.com/docs/privacy/gdpr-compliance",
-     "snippet": "s Trash Privacy Overview Data collection Data storage GDPR compliance HIPAA guidance CCPA guidance SOC 2 Ad blockers Copy page PostHog & GDPR com"
+     "snippet": "e Trash Privacy Overview Data collection Data storage GDPR compliance HIPAA guidance CCPA guidance SOC 2 Ad blockers Copy page PostHog & GDPR com"
     },
     {
      "url": "https://posthog.com/dpa",
@@ -8630,7 +8820,7 @@
  },
  "deel": {
   "id": "deel",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.deel.com",
   "pages": [
    {
@@ -8710,7 +8900,7 @@
  },
  "wrike": {
   "id": "wrike",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.wrike.com",
   "pages": [
    {
@@ -8820,7 +9010,7 @@
  },
  "digitalocean": {
   "id": "digitalocean",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.digitalocean.com",
   "pages": [
    {
@@ -8930,7 +9120,7 @@
  },
  "resend": {
   "id": "resend",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://resend.com",
   "pages": [
    {
@@ -9052,7 +9242,7 @@
  },
  "cloudflare": {
   "id": "cloudflare",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.cloudflare.com",
   "pages": [
    {
@@ -9110,67 +9300,79 @@
    "trust_url": "https://www.cloudflare.com/trust-hub/compliance-resources/"
   },
   "hits": {
-   "gdpr": [
+   "soc2_type2": [
     {
      "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
-     "snippet": "count access? Cloudflare status COMPLIANCE Compliance resources Trust GDPR Responsible AI Transparency report Report abuse PUBLIC INTEREST Proje"
+     "snippet": "RAMP Government Risk and Authorization Management Program. Learn more SOC 2 Type II Certification to attest to Security, Confidentiality, and Availabilit"
     },
-    {
-     "url": "https://www.cloudflare.com/cybersecurity/",
-     "snippet": "count access? Cloudflare status Compliance Compliance resources Trust GDPR Responsible AI Transparency report Report abuse Company About Cloudfl"
-    }
-   ],
-   "soc2_type2": [
     {
      "url": "https://www.cloudflare.com/trust-hub/",
      "snippet": "ifications. Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others . Learn More Trust-focused technologies Cloudflare gives"
-    },
-    {
-     "url": "https://www.cloudflare.com/trust-hub/gdpr/",
-     "snippet": "maintain the following validations: ISO 27001, ISO 27701, ISO 27018, SOC 2 Type II, and PCI DSS Level 1 compliance. We are also certified to the Europea"
     }
    ],
    "soc2": [
     {
-     "url": "https://www.cloudflare.com/trust-hub/",
-     "snippet": "ifications. Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others . Learn More Trust-focused technologies Cloudflar"
+     "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+     "snippet": "RAMP Government Risk and Authorization Management Program. Learn more SOC 2 Type II Certification to attest to Security, Confidentiality, and Ava"
     },
     {
-     "url": "https://www.cloudflare.com/trust-hub/gdpr/",
-     "snippet": "maintain the following validations: ISO 27001, ISO 27701, ISO 27018, SOC 2 Type II, and PCI DSS Level 1 compliance. We are also certified to the"
+     "url": "https://www.cloudflare.com/trust-hub/",
+     "snippet": "ifications. Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others . Learn More Trust-focused technologies Cloudflar"
     }
    ],
    "iso27001": [
     {
-     "url": "https://www.cloudflare.com/trust-hub/",
-     "snippet": "ange of important security certifications. Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others . Learn More Trust-foc"
+     "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+     "snippet": ". Download from dashboard Get instructions Certifications and Reports ISO 27001:2022 Implementation of an Information Security Management System (ISM"
     },
     {
-     "url": "https://www.cloudflare.com/trust-hub/gdpr/",
-     "snippet": "s for personal data. We currently maintain the following validations: ISO 27001, ISO 27701, ISO 27018, SOC 2 Type II, and PCI DSS Level 1 compliance."
+     "url": "https://www.cloudflare.com/trust-hub/",
+     "snippet": "ange of important security certifications. Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others . Learn More Trust-foc"
+    }
+   ],
+   "cyber_essentials": [
+    {
+     "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+     "snippet": "oved GDPR Article 40 Code of Conduct. Read the report here Learn more Cyber Essentials Cloudflare’s certificate can be found here . Learn more C5:2020 Cloud"
     }
    ],
    "pci_dss": [
     {
-     "url": "https://www.cloudflare.com/trust-hub/",
-     "snippet": "rity certifications. Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others . Learn More Trust-focused technologies Cl"
+     "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+     "snippet": "n place in accordance to the AICPA Trust Service Criteria. Learn more PCI DSS 4.0 Payment Card Industry Data Security Standard Attestation of Compl"
     },
     {
-     "url": "https://www.cloudflare.com/trust-hub/gdpr/",
-     "snippet": "wing validations: ISO 27001, ISO 27701, ISO 27018, SOC 2 Type II, and PCI DSS Level 1 compliance. We are also certified to the European Cloud Code"
+     "url": "https://www.cloudflare.com/trust-hub/",
+     "snippet": "rity certifications. Explore our posture around ISO 27001, ISO 27701, PCI DSS, SOC 2 Type II, and others . Learn More Trust-focused technologies Cl"
+    }
+   ],
+   "hipaa": [
+    {
+     "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+     "snippet": "t and Assessment Program, Cloudflare for Government-Japan. Learn more HIPAA The Health Insurance Portability and Accountability Act (HIPAA) sets"
+    }
+   ],
+   "gdpr": [
+    {
+     "url": "https://www.cloudflare.com/trust-hub/compliance-resources/",
+     "snippet": "Try again Close search Trust Hub / Privacy & data protection Europe (GDPR) Brazil (LGPD) Japan (APPI) Singapore (PDPA) South Korea (PIPA) India"
+    },
+    {
+     "url": "https://www.cloudflare.com/privacypolicy/",
+     "snippet": "under the European Union (“EU”) General Data Protection Regulations (“GDPR”) and its United Kingdom (“UK”) GDPR counterpart. Cloudflare is a dat"
     }
    ],
    "ai_no_training": [
     {
      "url": "https://www.cloudflare.com/trust-hub/responsible-ai/",
-     "snippet": "e privacy and security of our customers’ content is paramount, and we do not use our customers’ content to train any LLMs. Cloudflare’s strength proposition lies in the ability of ou"
+     "snippet": "evelop, we only use this data to improve protections for everyone. We don’t use customer data to train, improve, or develop any publicly available large language models (LL"
     }
    ]
   }
  },
  "perplexity": {
   "id": "perplexity",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://www.perplexity.ai",
   "pages": [
    {
@@ -9202,6 +9404,10 @@
     "status": 200
    },
    {
+    "url": "https://www.perplexity.ai/hub/solutions/security",
+    "status": 200
+   },
+   {
     "url": "https://perplexity.ai/hub/security",
     "status": 200
    },
@@ -9214,24 +9420,20 @@
     "status": 200
    },
    {
-    "url": "https://www.perplexity.ai/hub/legal/sub-processor-notification-subscription",
-    "status": 200
-   },
-   {
-    "url": "https://docs.perplexity.ai/docs/resources/privacy-security",
+    "url": "https://www.perplexity.ai/hub/legal/responsible-ai",
     "status": 200
    }
   ],
   "links": {
-   "subprocessors_url": "https://www.perplexity.ai/hub/legal/sub-processor-notification-subscription",
+   "subprocessors_url": null,
    "dpa_url": "https://www.perplexity.ai/hub/legal/dpa",
    "trust_url": "https://www.perplexity.ai/hub/security"
   },
   "hits": {
    "soc2_type2": [
     {
-     "url": "https://www.perplexity.ai/enterprise",
-     "snippet": "t Perplexity, we manage customer data with enterprise-grade security. SOC 2 Type II Certified Have peace of mind with industry-leading privacy and securi"
+     "url": "https://www.perplexity.ai/hub/enterprise",
+     "snippet": "gn Learn more No training Company data is never used to train models. SOC 2 Type II and FedRAMP Moderate Independently audited and SOC 2 Type II certifie"
     },
     {
      "url": "https://www.perplexity.ai/hub/security",
@@ -9240,45 +9442,67 @@
    ],
    "soc2": [
     {
-     "url": "https://www.perplexity.ai/enterprise",
-     "snippet": "t Perplexity, we manage customer data with enterprise-grade security. SOC 2 Type II Certified Have peace of mind with industry-leading privacy an"
+     "url": "https://www.perplexity.ai/hub/enterprise",
+     "snippet": "gn Learn more No training Company data is never used to train models. SOC 2 Type II and FedRAMP Moderate Independently audited and SOC 2 Type II"
     },
     {
      "url": "https://www.perplexity.ai/hub/security",
      "snippet": "our top priority Perplexity is built with modern security principles. SOC 2 Type 2 certified SOC 2 Type 2 certified by independent auditors — ens"
     }
    ],
+   "pci_dss": [
+    {
+     "url": "https://www.perplexity.ai/hub/enterprise",
+     "snippet": "ajor standards and regulations such as SOC 2 Type II, GDPR, HIPAA and PCI DSS, and use industry-leading tools and processes to proactively detect a"
+    },
+    {
+     "url": "https://www.perplexity.ai/hub/solutions/security",
+     "snippet": "1, and FedRAMP 20x Independently audited and certified, with GDPR and PCI DSS compliance, SCIM provisioning, and real-time audit logs. Get more don"
+    }
+   ],
    "hipaa": [
     {
-     "url": "https://www.perplexity.ai/enterprise",
-     "snippet": "n our LLMs on enterprise customer's data. Perplexity is also GDPR and HIPAA compliant. Configurable file retention Safekeep your work with privat"
+     "url": "https://www.perplexity.ai/hub/enterprise",
+     "snippet": "and API Platform is FedRAMP 20x Class C (Moderate) certified. GDPR / HIPAA / BAA Compliant with GDPR and HIPAA, with a BAA available for regulat"
     },
     {
      "url": "https://www.perplexity.ai/hub/security",
      "snippet": "g your information remains protected at all times. GDPR-compliant and HIPAA-aligned safeguards Your data is handled in compliance with GDPR and H"
     }
    ],
+   "baa": [
+    {
+     "url": "https://www.perplexity.ai/hub/enterprise",
+     "snippet": "Platform is FedRAMP 20x Class C (Moderate) certified. GDPR / HIPAA / BAA Compliant with GDPR and HIPAA, with a BAA available for regulated dat"
+    }
+   ],
    "gdpr": [
     {
-     "url": "https://www.perplexity.ai/enterprise",
-     "snippet": "ever train our LLMs on enterprise customer's data. Perplexity is also GDPR and HIPAA compliant. Configurable file retention Safekeep your work w"
+     "url": "https://www.perplexity.ai/hub/enterprise",
+     "snippet": "erprise and API Platform is FedRAMP 20x Class C (Moderate) certified. GDPR / HIPAA / BAA Compliant with GDPR and HIPAA, with a BAA available for"
     },
     {
      "url": "https://www.perplexity.ai/hub/security",
      "snippet": "auditors — ensuring your information remains protected at all times. GDPR-compliant and HIPAA-aligned safeguards Your data is handled in compli"
     }
    ],
+   "iso27001": [
+    {
+     "url": "https://www.perplexity.ai/hub/solutions/security",
+     "snippet": "d require per-person credentials on every integration. SOC 2 Type II, ISO 27001, and FedRAMP 20x Independently audited and certified, with GDPR and P"
+    }
+   ],
    "ai_no_training": [
     {
-     "url": "https://docs.perplexity.ai/docs/resources/privacy-security",
-     "snippet": "y. No training by default: Under the API Terms of Service, Perplexity does not use Customer Content to train generative AI models. Certain APIs may be subject to product-specific"
+     "url": "https://www.perplexity.ai/hub/solutions/security",
+     "snippet": "n the task ends. No training on enterprise data Enterprise workspaces do not train Perplexity or third-party models on customer inputs, outputs, or connected data. Least-privilege admin controls Ad"
     }
    ]
   }
  },
  "lovable": {
   "id": "lovable",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://lovable.dev",
   "pages": [
    {
@@ -9339,7 +9563,7 @@
    "soc2_type2": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "man audits it, and a third party red-teams the platform each quarter. SOC 2 Type II and ISO 27001 cover general information security. Data residency Lova"
+     "snippet": "ty standard written for AI agents. Quarterly third-party red-teaming, SOC 2 Type II , and ISO 27001 add further assurance. Your data, where you need it L"
     },
     {
      "url": "https://lovable.dev/blog/a-founders-guide-to-lovable-security",
@@ -9349,7 +9573,7 @@
    "soc2": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "man audits it, and a third party red-teams the platform each quarter. SOC 2 Type II and ISO 27001 cover general information security. Data reside"
+     "snippet": "ty standard written for AI agents. Quarterly third-party red-teaming, SOC 2 Type II , and ISO 27001 add further assurance. Your data, where you n"
     },
     {
      "url": "https://lovable.dev/blog/a-founders-guide-to-lovable-security",
@@ -9359,7 +9583,7 @@
    "iso27001": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "a third party red-teams the platform each quarter. SOC 2 Type II and ISO 27001 cover general information security. Data residency Lovable Cloud supp"
+     "snippet": "for AI agents. Quarterly third-party red-teaming, SOC 2 Type II , and ISO 27001 add further assurance. Your data, where you need it Lovable Cloud hos"
     },
     {
      "url": "https://lovable.dev/blog/a-founders-guide-to-lovable-security",
@@ -9379,17 +9603,7 @@
    "eu_residency": [
     {
      "url": "https://lovable.dev/security",
-     "snippet": "rter. SOC 2 Type II and ISO 27001 cover general information security. Data residency Lovable Cloud supports regional data hosting in the EU, US, and Asia Pacific. Customer data remains in the region you select"
-    }
-   ],
-   "ai_opt_out": [
-    {
-     "url": "https://lovable.dev/security",
-     "snippet": "and workspace level. Enterprise and Business plan data is not used to train models Free and Pro plan subscribers can opt out of model training in their account settings. When we work with AI pro"
-    },
-    {
-     "url": "https://lovable.dev/privacy",
-     "snippet": "driven features for your workspace; Train and develop our AI models — train, develop, and improve our AI models, as described in Section 5 (with an opt-out); Improve and research — analyze usage to improve performance, functi"
+     "snippet": "001 add further assurance. Your data, where you need it Lovable Cloud hosts in the EU, U.S., or Asia Pacific, with no cross-region movement by default and"
     }
    ],
    "ai_no_training": [
@@ -9397,12 +9611,18 @@
      "url": "https://lovable.dev/privacy",
      "snippet": "ct is used only to operate the integration and generate responses; we do not use it to train AI models. Device features and local processing. Some of our applicat"
     }
+   ],
+   "ai_opt_out": [
+    {
+     "url": "https://lovable.dev/privacy",
+     "snippet": "driven features for your workspace; Train and develop our AI models — train, develop, and improve our AI models, as described in Section 5 (with an opt-out); Improve and research — analyze usage to improve performance, functi"
+    }
    ]
   }
  },
  "todoist": {
   "id": "todoist",
-  "scanned": "2026-12-02",
+  "scanned": "2027-01-02",
   "origin": "https://todoist.com",
   "pages": [
    {
